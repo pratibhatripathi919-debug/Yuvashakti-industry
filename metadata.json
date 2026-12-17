@@ -1,0 +1,6 @@
+{
+  "name": "Siteframe",
+  "description": "Design your website from your domain name with live visual customization, information architecture blueprints, design system tokens, DNS setup, and standalone HTML export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

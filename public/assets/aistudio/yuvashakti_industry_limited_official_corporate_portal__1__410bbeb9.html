@@ -1,0 +1,3837 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuvashakti Industry Limited (YIL) | Contracting, Tenders, EXIM, Mining, Security & IT</title>
+    <meta name="description" content="Official corporate portal of Yuvashakti Industry Limited (CIN: U41001UP2025PLC232765), Lucknow, Uttar Pradesh. Multi-dimensional public limited enterprise across Civil Construction, Government Tenders, Global Import-Export, Mining, PSARA Security, and IT Governance.">
+    <meta property="og:title" content="Yuvashakti Industry Limited (YIL) | Official Corporate Portal">
+    <meta property="og:description" content="Building India's multi-sector industrial backbone. CIN: U41001UP2025PLC232765 • Lucknow, Uttar Pradesh.">
+    <meta property="og:type" content="website">
+
+    <style>
+        /* =====================================================================
+           1. ECC-INSPIRED ARCHITECTURAL DESIGN TOKENS & RESET
+           ===================================================================== */
+        :root {
+            --bg-white: #FFFFFF;
+            --bg-offwhite: #F7F7F5;
+            --bg-stone: #EFECE6;
+            --bg-charcoal: #141619;
+            --bg-charcoal-card: #1D2025;
+            --text-dark: #141619;
+            --text-body: #4A4E57;
+            --text-muted: #767B85;
+            --accent-bronze: #B08D57;
+            --accent-bronze-dark: #8E6E3E;
+            --border-light: #E4E4E0;
+            --border-dark: rgba(255, 255, 255, 0.14);
+            --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Devanagari", sans-serif;
+            --font-display: "Helvetica Neue", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, "Noto Sans Devanagari", sans-serif;
+            --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            --ease-arch: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background-color: var(--bg-white);
+            color: var(--text-dark);
+            line-height: 1.65;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+            touch-action: manipulation;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1360px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        @media (min-width: 640px) {
+            .container { padding: 0 1.5rem; }
+        }
+
+        @media (min-width: 1024px) {
+            .container { padding: 0 3rem; }
+        }
+
+        /* =====================================================================
+           2. ECC-STYLE TRANSPARENT-TO-WHITE STICKY HEADER & MEGA DROPDOWNS
+           ===================================================================== */
+        .ecc-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            height: 72px;
+            display: flex;
+            align-items: center;
+            color: #FFFFFF;
+            background: linear-gradient(180deg, rgba(12, 14, 18, 0.78) 0%, rgba(12, 14, 18, 0) 100%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+            transition: background-color 0.38s var(--ease-arch), color 0.38s var(--ease-arch), height 0.38s var(--ease-arch), box-shadow 0.38s var(--ease-arch), border-color 0.38s var(--ease-arch);
+        }
+
+        @media (min-width: 1024px) {
+            .ecc-header { height: 86px; }
+        }
+
+        .ecc-header.scrolled {
+            background: #FFFFFF;
+            color: var(--text-dark);
+            height: 68px;
+            border-bottom: 1px solid var(--border-light);
+            box-shadow: 0 10px 30px rgba(20, 22, 25, 0.06);
+        }
+
+        @media (min-width: 1024px) {
+            .ecc-header.scrolled { height: 76px; }
+        }
+
+        .header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            gap: 0.5rem;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            min-width: 0;
+        }
+
+        @media (min-width: 640px) {
+            .brand-logo { gap: 0.85rem; }
+        }
+
+        .brand-mark {
+            width: 36px;
+            height: 36px;
+            flex-shrink: 0;
+            border: 1.5px solid currentColor;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: border-color 0.3s ease;
+        }
+
+        @media (min-width: 640px) {
+            .brand-mark { width: 42px; height: 42px; }
+        }
+
+        .ecc-header.scrolled .brand-mark {
+            border-color: var(--text-dark);
+        }
+
+        .brand-text-main {
+            font-family: var(--font-display);
+            font-size: 0.96rem;
+            font-weight: 800;
+            letter-spacing: 0.1em;
+            line-height: 1.1;
+            display: block;
+        }
+
+        @media (min-width: 640px) {
+            .brand-text-main { font-size: 1.15rem; letter-spacing: 0.14em; }
+        }
+
+        .brand-text-sub {
+            font-size: 0.54rem;
+            font-weight: 600;
+            letter-spacing: 0.16em;
+            opacity: 0.78;
+            display: block;
+            margin-top: 2px;
+        }
+
+        @media (min-width: 640px) {
+            .brand-text-sub { font-size: 0.62rem; letter-spacing: 0.24em; }
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            background: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1360px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        @media (min-width: 1024px) {
+            .container { padding: 0 3rem; }
+        }
+
+        /* =====================================================================
+           2. ECC-STYLE TRANSPARENT-TO-WHITE STICKY HEADER & MEGA DROPDOWNS
+           ===================================================================== */
+        .ecc-header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            height: 86px;
+            display: flex;
+            align-items: center;
+            color: #FFFFFF;
+            background: linear-gradient(180deg, rgba(12, 14, 18, 0.72) 0%, rgba(12, 14, 18, 0) 100%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+            transition: background-color 0.38s var(--ease-arch), color 0.38s var(--ease-arch), height 0.38s var(--ease-arch), box-shadow 0.38s var(--ease-arch), border-color 0.38s var(--ease-arch);
+        }
+
+        .ecc-header.scrolled {
+            background: #FFFFFF;
+            color: var(--text-dark);
+            height: 76px;
+            border-bottom: 1px solid var(--border-light);
+            box-shadow: 0 10px 30px rgba(20, 22, 25, 0.06);
+        }
+
+        .header-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        .brand-logo {
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+        }
+
+        .brand-mark {
+            width: 42px;
+            height: 42px;
+            border: 1.5px solid currentColor;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: border-color 0.3s ease;
+        }
+
+        .ecc-header.scrolled .brand-mark {
+            border-color: var(--text-dark);
+        }
+
+        .brand-text-main {
+            font-family: var(--font-display);
+            font-size: 1.15rem;
+            font-weight: 800;
+            letter-spacing: 0.14em;
+            line-height: 1.1;
+            display: block;
+        }
+
+        .brand-text-sub {
+            font-size: 0.62rem;
+            font-weight: 600;
+            letter-spacing: 0.24em;
+            opacity: 0.78;
+            display: block;
+            margin-top: 2px;
+        }
+
+        /* Primary Navigation */
+        .nav-primary {
+            display: none;
+            align-items: center;
+            gap: 2.25rem;
+        }
+
+        @media (min-width: 1024px) {
+            .nav-primary { display: flex; }
+        }
+
+        .nav-item {
+            position: relative;
+            padding: 1.65rem 0;
+        }
+
+        .nav-trigger {
+            font-size: 0.88rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            color: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            position: relative;
+        }
+
+        .nav-trigger::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 1.5px;
+            background: var(--accent-bronze);
+            transition: width 0.3s var(--ease-arch);
+        }
+
+        .nav-item:hover .nav-trigger::after {
+            width: 100%;
+        }
+
+        .dropdown-panel {
+            position: absolute;
+            top: 100%;
+            left: -1.25rem;
+            min-width: 280px;
+            background: #FFFFFF;
+            color: var(--text-dark);
+            border: 1px solid var(--border-light);
+            box-shadow: 0 24px 48px rgba(20, 22, 25, 0.14);
+            padding: 1.25rem 0;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(10px);
+            transition: all 0.28s var(--ease-arch);
+            z-index: 120;
+        }
+
+        .nav-item:hover .dropdown-panel {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdown-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.62rem 1.5rem;
+            font-size: 0.84rem;
+            font-weight: 500;
+            color: var(--text-body);
+            transition: background-color 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
+        }
+
+        .dropdown-link:hover {
+            background: var(--bg-offwhite);
+            color: var(--text-dark);
+            padding-left: 1.85rem;
+        }
+
+        /* Header Utility Actions */
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.45rem;
+            flex-shrink: 0;
+        }
+
+        @media (min-width: 640px) {
+            .header-actions { gap: 1.1rem; }
+        }
+
+        .icon-action {
+            width: 40px;
+            height: 40px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            color: inherit;
+            border-radius: 50%;
+            transition: background-color 0.25s ease;
+        }
+
+        .icon-action:hover {
+            background: rgba(176, 141, 87, 0.18);
+        }
+
+        .lang-pill {
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            padding: 0.42rem 0.65rem;
+            min-height: 36px;
+            border: 1px solid currentColor;
+            color: inherit;
+            transition: all 0.25s ease;
+        }
+
+        @media (min-width: 640px) {
+            .lang-pill { font-size: 0.76rem; letter-spacing: 0.08em; padding: 0.38rem 0.72rem; }
+        }
+
+        .lang-pill:hover {
+            background: var(--accent-bronze);
+            border-color: var(--accent-bronze);
+            color: #FFFFFF;
+        }
+
+        .hamburger-btn {
+            display: inline-flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 5px;
+            width: 42px;
+            height: 42px;
+            padding: 8px;
+            color: inherit;
+        }
+
+        .hamburger-line {
+            width: 100%;
+            height: 1.75px;
+            background: currentColor;
+            transition: transform 0.3s ease;
+        }
+
+        /* =====================================================================
+           3. FULL-BLEED ARCHITECTURAL HERO SLIDER (EXACT ECC LAYOUT)
+           ===================================================================== */
+        .hero-section {
+            position: relative;
+            min-height: 100svh;
+            background: #101215;
+            color: #FFFFFF;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 6.25rem 0 5.5rem;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-section {
+                height: 100vh;
+                min-height: 680px;
+                max-height: 980px;
+                padding: 0;
+            }
+        }
+
+        .hero-slides-bg {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+        }
+
+        .hero-slide-layer {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transform: scale(1.04);
+            transition: opacity 0.9s var(--ease-arch), transform 1.4s var(--ease-arch);
+        }
+
+        .hero-slide-layer.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .hero-slide-layer img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.62) contrast(1.06);
+        }
+
+        .hero-scrim {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            background: linear-gradient(90deg, rgba(12, 14, 18, 0.86) 0%, rgba(12, 14, 18, 0.56) 55%, rgba(12, 14, 18, 0.42) 100%);
+        }
+
+        .hero-rail {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-rail {
+                flex-direction: column;
+                align-items: flex-end;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+        }
+
+        .hero-content-wrap {
+            position: relative;
+            z-index: 5;
+            width: 100%;
+            padding-top: 1rem;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-content-wrap { padding-top: 3rem; }
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr 120px;
+            }
+        }
+
+        .hero-cin-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent-bronze);
+            margin-bottom: 1rem;
+            word-break: break-word;
+        }
+
+        @media (min-width: 640px) {
+            .hero-cin-tag {
+                gap: 0.65rem;
+                font-size: 0.74rem;
+                letter-spacing: 0.16em;
+                margin-bottom: 1.35rem;
+            }
+        }
+
+        .hero-cin-tag::before {
+            content: '';
+            width: 20px;
+            height: 1px;
+            flex-shrink: 0;
+            background: var(--accent-bronze);
+        }
+
+        @media (min-width: 640px) {
+            .hero-cin-tag::before { width: 32px; }
+        }
+
+        .hero-headline {
+            font-family: var(--font-display);
+            font-size: clamp(1.95rem, 6.5vw, 4.45rem);
+            font-weight: 600;
+            line-height: 1.12;
+            letter-spacing: -0.02em;
+            max-width: 820px;
+            margin-bottom: 1.15rem;
+            transition: opacity 0.45s ease, transform 0.45s var(--ease-arch);
+        }
+
+        @media (min-width: 1024px) {
+            .hero-headline { line-height: 1.09; margin-bottom: 1.5rem; }
+        }
+
+        .hero-subcopy {
+            font-size: clamp(0.92rem, 1.3vw, 1.12rem);
+            color: rgba(255, 255, 255, 0.84);
+            max-width: 600px;
+            margin-bottom: 1.75rem;
+            font-weight: 400;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-subcopy { margin-bottom: 2.25rem; }
+        }
+
+        .ecc-link-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.75rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.85rem 1.35rem;
+            min-height: 46px;
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            color: #FFFFFF;
+            background: transparent;
+            transition: all 0.32s var(--ease-arch);
+        }
+
+        @media (min-width: 640px) {
+            .ecc-link-btn {
+                gap: 0.85rem;
+                font-size: 0.88rem;
+                padding: 0.95rem 1.85rem;
+            }
+        }
+
+        .ecc-link-btn:hover {
+            background: #FFFFFF;
+            color: var(--text-dark);
+            border-color: #FFFFFF;
+        }
+
+        .ecc-link-btn-dark {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.7rem;
+            font-size: 0.8rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            padding: 0.82rem 1.35rem;
+            min-height: 46px;
+            border: 1px solid var(--text-dark);
+            color: var(--text-dark);
+            background: transparent;
+            transition: all 0.32s var(--ease-arch);
+        }
+
+        @media (min-width: 640px) {
+            .ecc-link-btn-dark {
+                gap: 0.75rem;
+                font-size: 0.84rem;
+                padding: 0.88rem 1.7rem;
+            }
+        }
+
+        .slide-counter {
+            font-family: var(--font-mono);
+            font-size: 0.88rem;
+            letter-spacing: 0.14em;
+            color: rgba(255, 255, 255, 0.85);
+            display: flex;
+            align-items: baseline;
+            gap: 0.35rem;
+        }
+
+        .slide-counter strong {
+            font-size: 1.35rem;
+            color: #FFFFFF;
+            font-weight: 700;
+        }
+
+        .rail-arrows {
+            display: flex;
+            flex-direction: row;
+            gap: 0.65rem;
+        }
+
+        @media (min-width: 1024px) {
+            .rail-arrows { flex-direction: column; }
+        }
+
+        .rail-arrow-btn {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.32);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.25s ease;
+        }
+
+        .rail-arrow-btn:hover {
+            background: var(--accent-bronze);
+            border-color: var(--accent-bronze);
+        }
+
+        .hero-bottom-bar {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            z-index: 6;
+            border-top: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(12, 14, 18, 0.65);
+            backdrop-filter: blur(8px);
+        }
+
+        .hero-ticker-row {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 0.45rem;
+            padding: 0.75rem 0;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            color: rgba(255, 255, 255, 0.78);
+        }
+
+        @media (min-width: 768px) {
+            .hero-ticker-row {
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 1rem;
+                padding: 0.9rem 0;
+                font-size: 0.72rem;
+            }
+        }
+
+        /* =====================================================================
+           4. SECTION COMMONS & 'WELCOME' ASYMMETRIC HERITAGE SECTION
+           ===================================================================== */
+        .section-pad {
+            padding: 3.75rem 0;
+        }
+
+        @media (min-width: 768px) {
+            .section-pad { padding: 5.5rem 0; }
+        }
+
+        @media (min-width: 1024px) {
+            .section-pad { padding: 7.5rem 0; }
+        }
+
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--accent-bronze);
+            margin-bottom: 0.75rem;
+        }
+
+        @media (min-width: 640px) {
+            .eyebrow { font-size: 0.78rem; letter-spacing: 0.18em; margin-bottom: 0.85rem; }
+        }
+
+        .sec-heading {
+            font-family: var(--font-display);
+            font-size: clamp(1.65rem, 4.5vw, 3.1rem);
+            font-weight: 600;
+            line-height: 1.16;
+            letter-spacing: -0.02em;
+            color: var(--text-dark);
+        }
+
+        .welcome-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        @media (min-width: 1024px) {
+            .welcome-grid {
+                grid-template-columns: 1.05fr 0.95fr;
+                gap: 5rem;
+            }
+        }
+
+        .story-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.85rem;
+            margin-top: 1.75rem;
+        }
+
+        .metrics-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+            margin-top: 2.5rem;
+            padding-top: 1.75rem;
+            border-top: 1px solid var(--border-light);
+        }
+
+        @media (min-width: 540px) {
+            .metrics-row {
+                grid-template-columns: repeat(3, 1fr);
+                gap: 1.5rem;
+                margin-top: 3.25rem;
+                padding-top: 2.25rem;
+            }
+        }
+
+        .metric-num {
+            font-family: var(--font-display);
+            font-size: clamp(1.85rem, 3.4vw, 2.85rem);
+            font-weight: 700;
+            line-height: 1;
+            color: var(--text-dark);
+            margin-bottom: 0.4rem;
+        }
+
+        .metric-lbl {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .arch-frame {
+            position: relative;
+            background: #141619;
+            border: 1px solid var(--border-light);
+            overflow: hidden;
+            height: 300px;
+        }
+
+        @media (min-width: 640px) {
+            .arch-frame { height: 440px; }
+        }
+
+        /* =====================================================================
+           4. SECTION COMMONS & 'WELCOME' ASYMMETRIC HERITAGE SECTION
+           ===================================================================== */
+        .section-pad {
+            padding: 5.5rem 0;
+        }
+
+        @media (min-width: 1024px) {
+            .section-pad { padding: 7.5rem 0; }
+        }
+
+        .eyebrow {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--accent-bronze);
+            margin-bottom: 0.85rem;
+        }
+
+        .sec-heading {
+            font-family: var(--font-display);
+            font-size: clamp(1.95rem, 3.6vw, 3.1rem);
+            font-weight: 600;
+            line-height: 1.15;
+            letter-spacing: -0.02em;
+            color: var(--text-dark);
+        }
+
+        .welcome-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3.5rem;
+            align-items: start;
+        }
+
+        @media (min-width: 1024px) {
+            .welcome-grid {
+                grid-template-columns: 1.05fr 0.95fr;
+                gap: 5rem;
+            }
+        }
+
+        .story-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .metrics-row {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 3.25rem;
+            padding-top: 2.25rem;
+            border-top: 1px solid var(--border-light);
+        }
+
+        .metric-num {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 3.4vw, 2.85rem);
+            font-weight: 700;
+            line-height: 1;
+            color: var(--text-dark);
+            margin-bottom: 0.45rem;
+        }
+
+        .metric-lbl {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            line-height: 1.4;
+        }
+
+        .arch-frame {
+            position: relative;
+            background: #141619;
+            border: 1px solid var(--border-light);
+            overflow: hidden;
+            height: 440px;
+        }
+
+        .arch-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: contrast(1.05) brightness(0.86);
+            transition: transform 0.7s var(--ease-arch);
+        }
+
+        .arch-frame:hover img {
+            transform: scale(1.04);
+        }
+
+        .arch-frame-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(20, 22, 25, 0.25) 0%, rgba(20, 22, 25, 0.15) 55%, rgba(20, 22, 25, 0.88) 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 1.5rem;
+            pointer-events: none;
+        }
+
+        .cert-strip {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1px;
+            background: var(--border-light);
+            border: 1px solid var(--border-light);
+            border-top: none;
+        }
+
+        @media (min-width: 540px) {
+            .cert-strip { grid-template-columns: 1fr 1fr; }
+        }
+
+        .cert-box {
+            background: #FFFFFF;
+            padding: 1.05rem 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+        }
+
+        /* =====================================================================
+           5. 'EXPERTISE' 3-COLUMN ARCHITECTURAL CARDS (EXACT ECC STYLE)
+           ===================================================================== */
+        .expertise-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 1.5rem;
+            margin-bottom: 2.25rem;
+        }
+
+        @media (min-width: 1024px) {
+            .expertise-header { gap: 2rem; margin-bottom: 3.5rem; }
+        }
+
+        .expertise-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem 1.5rem;
+            border-bottom: 1px solid var(--border-light);
+            margin-bottom: 2rem;
+        }
+
+        .exp-tab {
+            padding: 0.75rem 0;
+            font-size: 0.84rem;
+            font-weight: 600;
+            text-align: left;
+            color: var(--text-muted);
+            border-bottom: 2px solid transparent;
+            transition: all 0.25s ease;
+        }
+
+        @media (min-width: 640px) {
+            .exp-tab { padding: 0.85rem 0; font-size: 0.88rem; }
+        }
+
+        .cert-box {
+            background: #FFFFFF;
+            padding: 1.15rem 1.35rem;
+            display: flex;
+            align-items: center;
+            gap: 0.85rem;
+        }
+
+        /* =====================================================================
+           5. 'EXPERTISE' 3-COLUMN ARCHITECTURAL CARDS (EXACT ECC STYLE)
+           ===================================================================== */
+        .expertise-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 2rem;
+            margin-bottom: 3.5rem;
+        }
+
+        .expertise-tabs {
+            display: flex;
+            gap: 1.5rem;
+            border-bottom: 1px solid var(--border-light);
+            margin-bottom: 2.5rem;
+        }
+
+        .exp-tab {
+            padding: 0.85rem 0;
+            font-size: 0.88rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            border-bottom: 2px solid transparent;
+            transition: all 0.25s ease;
+        }
+
+        .exp-tab.active {
+            color: var(--text-dark);
+            border-bottom-color: var(--accent-bronze);
+        }
+
+        .cards-3-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+
+        @media (min-width: 768px) {
+            .cards-3-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+
+        .exp-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.4s var(--ease-arch), box-shadow 0.4s var(--ease-arch), border-color 0.4s ease;
+        }
+
+        .exp-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 24px 48px rgba(20, 22, 25, 0.09);
+            border-color: var(--accent-bronze);
+        }
+
+        .exp-visual {
+            height: 230px;
+            background: #141619;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .exp-visual img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.88) contrast(1.05);
+            transition: transform 0.65s var(--ease-arch);
+        }
+
+        .exp-card:hover .exp-visual img {
+            transform: scale(1.07);
+        }
+
+        .exp-visual-tag {
+            position: absolute;
+            bottom: 0.85rem;
+            left: 1rem;
+            background: rgba(20, 22, 25, 0.84);
+            color: #E6C792;
+            font-family: var(--font-mono);
+            font-size: 0.68rem;
+            letter-spacing: 0.12em;
+            padding: 0.28rem 0.65rem;
+            border-left: 2px solid var(--accent-bronze);
+        }
+
+        .exp-body {
+            padding: 2rem 1.75rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .exp-title {
+            font-size: 1.28rem;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+            color: var(--text-dark);
+        }
+
+        .exp-desc {
+            font-size: 0.9rem;
+            color: var(--text-body);
+            margin-bottom: 1.75rem;
+        }
+
+        .inline-arrow-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.84rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--text-dark);
+            transition: color 0.25s ease, gap 0.25s ease;
+        }
+
+        .inline-arrow-link:hover {
+            color: var(--accent-bronze-dark);
+            gap: 0.9rem;
+        }
+
+        /* =====================================================================
+           6. 'SECTORS' INTERACTIVE EXPANDABLE STRIP (EXACT ECC SHOWCASE)
+           ===================================================================== */
+        .sectors-strip {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+            margin-top: 3rem;
+        }
+
+        @media (min-width: 1024px) {
+            .sectors-strip {
+                flex-direction: row;
+                height: 490px;
+                gap: 0.65rem;
+            }
+        }
+
+        .sector-panel {
+            position: relative;
+            background: #181B20;
+            color: #FFFFFF;
+            overflow: hidden;
+            min-height: 175px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            padding: 1.4rem;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: flex 0.55s var(--ease-arch), border-color 0.3s ease;
+        }
+
+        @media (min-width: 1024px) {
+            .sector-panel { min-height: 155px; padding: 1.75rem; }
+            .sector-panel.active, .sector-panel:hover {
+                flex: 3.1;
+                border-color: var(--accent-bronze);
+            }
+        }
+
+        .sector-panel-bg {
+            position: absolute;
+            inset: 0;
+            opacity: 0.65;
+            transition: opacity 0.45s ease, transform 0.7s var(--ease-arch);
+        }
+
+        .sector-panel-bg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.82);
+        }
+
+        .sector-panel.active .sector-panel-bg,
+        .sector-panel:hover .sector-panel-bg {
+            opacity: 0.92;
+            transform: scale(1.05);
+        }
+
+        .sector-panel-scrim {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(16, 18, 22, 0.28) 0%, rgba(16, 18, 22, 0.92) 100%);
+        }
+
+        .sector-panel.active .sector-panel-bg,
+        .sector-panel:hover .sector-panel-bg {
+            opacity: 0.85;
+            transform: scale(1.04);
+        }
+
+        .sector-panel-scrim {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(16, 18, 22, 0.2) 0%, rgba(16, 18, 22, 0.92) 100%);
+        }
+
+        .sector-panel-content {
+            position: relative;
+            z-index: 3;
+        }
+
+        .sector-num {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            color: var(--accent-bronze);
+            letter-spacing: 0.14em;
+            display: block;
+            margin-bottom: 0.35rem;
+        }
+
+        .sector-name {
+            font-size: 1.32rem;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        .sector-extra {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: max-height 0.45s var(--ease-arch), opacity 0.35s ease, margin-top 0.35s ease;
+        }
+
+        .sector-panel.active .sector-extra,
+        .sector-panel:hover .sector-extra {
+            max-height: 220px;
+            opacity: 1;
+            margin-top: 0.75rem;
+        }
+
+        /* =====================================================================
+           7. 'LATEST PROJECTS' PORTFOLIO SECTION (EXACT ECC TABS + CARDS)
+           ===================================================================== */
+        .portfolio-controls {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 1.25rem;
+            margin: 2rem 0;
+            border-bottom: 1px solid var(--border-light);
+            padding-bottom: 1.25rem;
+        }
+
+        @media (min-width: 1024px) {
+            .portfolio-controls {
+                flex-direction: row;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 1.5rem;
+                margin: 2.5rem 0;
+                padding-bottom: 1rem;
+            }
+        }
+
+        .status-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.25rem;
+        }
+
+        @media (min-width: 640px) {
+            .status-tabs { gap: 2rem; }
+        }
+
+        .status-tab {
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--text-muted);
+            padding-bottom: 0.6rem;
+            border-bottom: 2px solid transparent;
+            transition: all 0.25s ease;
+        }
+
+        @media (min-width: 1024px) {
+            .status-tab {
+                font-size: 0.95rem;
+                padding-bottom: 0.75rem;
+                margin-bottom: -1.05rem;
+            }
+        }
+
+        .status-tab.active {
+            color: var(--text-dark);
+            border-bottom-color: var(--accent-bronze);
+        }
+
+        .project-card {
+            background: #FFFFFF;
+            border: 1px solid var(--border-light);
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            transition: transform 0.38s var(--ease-arch), box-shadow 0.38s var(--ease-arch), border-color 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 22px 44px rgba(20, 22, 25, 0.08);
+            border-color: var(--accent-bronze);
+        }
+
+        .project-media {
+            position: relative;
+            height: 220px;
+            background: #141619;
+            overflow: hidden;
+        }
+
+        .project-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: brightness(0.88);
+            transition: transform 0.6s var(--ease-arch);
+        }
+
+        .project-card:hover .project-media img {
+            transform: scale(1.06);
+        }
+
+        .project-badge {
+            position: absolute;
+            top: 0.9rem;
+            left: 0.9rem;
+            background: rgba(20, 22, 25, 0.86);
+            color: #E6C792;
+            font-family: var(--font-mono);
+            font-size: 0.66rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 0.28rem 0.65rem;
+        }
+
+        .project-meta {
+            padding: 1.5rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 1.25rem;
+        }
+
+        .project-client {
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--accent-bronze-dark);
+            margin-bottom: 0.35rem;
+        }
+
+        .project-title {
+            font-size: 1.12rem;
+            font-weight: 600;
+            line-height: 1.35;
+            color: var(--text-dark);
+        }
+
+        .project-foot {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.75rem;
+            padding-top: 0.9rem;
+            border-top: 1px solid var(--border-light);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .group-section {
+            background: var(--bg-charcoal);
+            color: #FFFFFF;
+        }
+
+        .group-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            align-items: start;
+        }
+
+        @media (min-width: 1024px) {
+            .group-grid {
+                grid-template-columns: 0.9fr 1.1fr;
+                gap: 4rem;
+            }
+        }
+
+        .group-cards-2col {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+        }
+
+        @media (min-width: 640px) {
+            .group-cards-2col { grid-template-columns: repeat(2, 1fr); }
+        }
+
+        .group-card {
+            background: var(--bg-charcoal-card);
+            border: 1px solid var(--border-dark);
+            padding: 2rem 1.75rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: border-color 0.3s ease, transform 0.35s var(--ease-arch), background-color 0.3s ease;
+        }
+
+        .group-card:hover {
+            border-color: var(--accent-bronze);
+            background: #23272E;
+            transform: translateY(-4px);
+        }
+
+        /* =====================================================================
+           9. 'BUILD YOUR CAREER' & MANDATE INQUIRY SPLIT BANNER
+           ===================================================================== */
+        .career-split {
+            display: grid;
+            grid-template-columns: 1fr;
+            border: 1px solid var(--border-light);
+            background: var(--bg-offwhite);
+        }
+
+        @media (min-width: 1024px) {
+            .career-split { grid-template-columns: 1.1fr 0.9fr; }
+        }
+
+        .career-left {
+            padding: 2.25rem 1.35rem;
+        }
+
+        @media (min-width: 640px) {
+            .career-left { padding: 3.25rem 2.25rem; }
+        }
+
+        @media (min-width: 1024px) {
+            .career-left { padding: 4.25rem 3.75rem; }
+        }
+
+        .career-right {
+            position: relative;
+            background: #1C1F24;
+            color: #FFFFFF;
+            padding: 2.25rem 1.35rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .career-right-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.24;
+            pointer-events: none;
+        }
+
+        @media (min-width: 640px) {
+            .career-right { padding: 3.25rem 2.25rem; }
+        }
+
+        @media (min-width: 1024px) {
+            .career-right { padding: 4.25rem 3.5rem; }
+        }
+
+        /* =====================================================================
+           10. ECC-STYLE ARCHITECTURAL FOOTER
+           ===================================================================== */
+        .ecc-footer {
+            background: #101215;
+            color: #FFFFFF;
+            padding: 3.25rem 0 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        @media (min-width: 1024px) {
+            .ecc-footer { padding: 4.5rem 0 2.5rem; }
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            padding-bottom: 2.25rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        @media (min-width: 1024px) {
+            .footer-top { gap: 2rem; padding-bottom: 3rem; }
+        }
+
+        .newsletter-form {
+            display: flex;
+            width: 100%;
+            max-width: 440px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .newsletter-input {
+            flex: 1;
+            min-width: 0;
+            background: transparent;
+            border: none;
+            padding: 0.85rem 0.85rem;
+            color: #FFFFFF;
+            font-size: 0.86rem;
+        }
+
+        .newsletter-input:focus { outline: none; }
+
+        .newsletter-submit {
+            padding: 0.85rem 1.15rem;
+            background: #FFFFFF;
+            color: var(--text-dark);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            flex-shrink: 0;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        @media (min-width: 640px) {
+            .newsletter-submit { padding: 0.85rem 1.5rem; font-size: 0.8rem; }
+        }
+
+        @media (min-width: 1024px) {
+            .career-left { padding: 4.25rem 3.75rem; }
+        }
+
+        .career-right {
+            position: relative;
+            background: #1C1F24;
+            color: #FFFFFF;
+            padding: 3.25rem 2.25rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .career-right-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.24;
+            pointer-events: none;
+        }
+
+        @media (min-width: 1024px) {
+            .career-right { padding: 4.25rem 3.5rem; }
+        }
+
+        /* =====================================================================
+           10. ECC-STYLE ARCHITECTURAL FOOTER
+           ===================================================================== */
+        .ecc-footer {
+            background: #101215;
+            color: #FFFFFF;
+            padding: 4.5rem 0 2.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .footer-top {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .newsletter-form {
+            display: flex;
+            width: 100%;
+            max-width: 440px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .newsletter-input {
+            flex: 1;
+            background: transparent;
+            border: none;
+            padding: 0.85rem 1rem;
+            color: #FFFFFF;
+            font-size: 0.86rem;
+        }
+
+        .newsletter-input:focus { outline: none; }
+
+        .newsletter-submit {
+            padding: 0.85rem 1.5rem;
+            background: #FFFFFF;
+            color: var(--text-dark);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+
+        .newsletter-submit:hover {
+            background: var(--accent-bronze);
+            color: #FFFFFF;
+        }
+
+        .footer-links-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1.5rem;
+            padding: 2.25rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            font-size: 0.88rem;
+        }
+
+        .footer-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.9rem 1.4rem;
+        }
+
+        @media (min-width: 640px) {
+            .footer-nav { gap: 1.75rem; }
+        }
+
+        .footer-nav a:hover { color: var(--accent-bronze); }
+
+        .footer-legal {
+            padding-top: 2rem;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            font-size: 0.76rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        /* =====================================================================
+           11. MODALS, DRAWERS & FULL-SCREEN SEARCH / MENU OVERLAYS
+           ===================================================================== */
+        .overlay-mask {
+            position: fixed;
+            inset: 0;
+            background: rgba(12, 14, 18, 0.82);
+            backdrop-filter: blur(6px);
+            z-index: 200;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem;
+        }
+
+        .overlay-mask.open { display: flex; }
+
+        .fullscreen-menu {
+            position: fixed;
+            inset: 0;
+            background: #141619;
+            color: #FFFFFF;
+            z-index: 220;
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 2rem 0 3rem;
+            overflow-y: auto;
+        }
+
+        .fullscreen-menu.open { display: flex; }
+
+        .modal-card {
+            width: 100%;
+            max-width: 680px;
+            max-height: 90vh;
+            overflow-y: auto;
+            background: #FFFFFF;
+            color: var(--text-dark);
+            border: 1px solid var(--border-light);
+            padding: 1.35rem;
+            box-shadow: 0 32px 64px rgba(0, 0, 0, 0.45);
+        }
+
+        @media (min-width: 640px) {
+            .modal-card { padding: 2.25rem; }
+        }
+
+        .drawer-right {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 480px;
+            max-width: 100vw;
+            background: #FFFFFF;
+            color: var(--text-dark);
+            z-index: 210;
+            padding: 1.35rem;
+            overflow-y: auto;
+            box-shadow: -24px 0 60px rgba(0, 0, 0, 0.35);
+        }
+
+        @media (min-width: 640px) {
+            .drawer-right { max-width: 95vw; padding: 2rem; }
+        }
+
+        .drawer-right {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: 480px;
+            max-width: 95vw;
+            background: #FFFFFF;
+            color: var(--text-dark);
+            z-index: 210;
+            padding: 2rem;
+            overflow-y: auto;
+            box-shadow: -24px 0 60px rgba(0, 0, 0, 0.35);
+        }
+
+        .field-label {
+            display: block;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--text-muted);
+            margin-bottom: 0.4rem;
+        }
+
+        .field-control {
+            width: 100%;
+            padding: 0.78rem 0.95rem;
+            border: 1px solid var(--border-light);
+            background: var(--bg-offwhite);
+            color: var(--text-dark);
+            font-family: inherit;
+            font-size: 0.9rem;
+        }
+
+        .field-control:focus {
+            outline: none;
+            border-color: var(--text-dark);
+            background: #FFFFFF;
+        }
+
+        #toast-banner {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            background: #141619;
+            color: #FFFFFF;
+            border-left: 3px solid var(--accent-bronze);
+            padding: 0.9rem 1.35rem;
+            font-size: 0.82rem;
+            z-index: 300;
+            display: none;
+            box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+        }
+
+        /* =====================================================================
+           12. DEDICATED SUB-PAGE VIEW SYSTEM (SPA MULTI-PAGE ROUTER)
+           ===================================================================== */
+        #subpage-view {
+            display: none;
+            min-height: 100vh;
+            background: var(--bg-white);
+            padding-top: 68px;
+        }
+
+        @media (min-width: 1024px) {
+            #subpage-view { padding-top: 76px; }
+        }
+
+        #subpage-view.active {
+            display: block;
+        }
+
+        #home-view.hidden {
+            display: none;
+        }
+
+        .subpage-hero {
+            position: relative;
+            background: #141619;
+            color: #FFFFFF;
+            padding: 3.25rem 0 2.75rem;
+            overflow: hidden;
+        }
+
+        @media (min-width: 1024px) {
+            .subpage-hero { padding: 5.5rem 0 4.5rem; }
+        }
+
+        .subpage-hero-bg {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.32;
+            pointer-events: none;
+        }
+
+        .subpage-hero-inner {
+            position: relative;
+            z-index: 2;
+        }
+
+        .subpage-breadcrumb {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem;
+            font-family: var(--font-mono);
+            font-size: 0.7rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.72);
+            margin-bottom: 1.15rem;
+        }
+
+        @media (min-width: 640px) {
+            .subpage-breadcrumb { gap: 0.65rem; font-size: 0.75rem; letter-spacing: 0.12em; margin-bottom: 1.5rem; }
+        }
+
+        .subpage-breadcrumb button {
+            color: var(--accent-bronze);
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            padding: 0.25rem 0;
+        }
+
+        .subpage-breadcrumb button:hover {
+            text-decoration: underline;
+        }
+
+        .subpage-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.25rem;
+            padding: 2.75rem 0 4.5rem;
+        }
+
+        @media (min-width: 1024px) {
+            .subpage-grid {
+                grid-template-columns: 1.35fr 0.65fr;
+                gap: 4.5rem;
+                padding: 4.5rem 0 6rem;
+            }
+        }
+
+        .subpage-card {
+            background: var(--bg-offwhite);
+            border: 1px solid var(--border-light);
+            padding: 1.35rem;
+        }
+
+        @media (min-width: 640px) {
+            .subpage-card { padding: 2rem; }
+        }
+
+        .subpage-spec-list {
+            margin-top: 1.25rem;
+            padding-left: 1.25rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.85rem;
+            color: var(--text-body);
+        }
+
+        /* Mobile Accordion inside Fullscreen Hamburger Menu */
+        .mobile-nav-group {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            padding-bottom: 0.85rem;
+        }
+
+        .mobile-nav-heading {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--accent-bronze);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            padding: 0.5rem 0;
+        }
+
+        .mobile-nav-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.55rem;
+            padding-top: 0.45rem;
+        }
+
+        .mobile-nav-links a {
+            font-size: 1.05rem;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 0.92);
+            padding: 0.3rem 0;
+        }
+
+        .mobile-nav-links a:hover {
+            color: var(--accent-bronze);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- =====================================================================
+         1. ECC-STYLE TRANSPARENT-TO-WHITE STICKY HEADER
+         ===================================================================== -->
+    <header id="ecc-header" class="ecc-header">
+        <div class="container header-row">
+            <!-- Brand Monogram & Wordmark -->
+            <a href="#top" onclick="goHomePage(event)" class="brand-logo" aria-label="Yuvashakti Industry Limited Home">
+                <div class="brand-mark">
+                    <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                        <path d="M6 7L16 18L26 7" stroke="currentColor" stroke-width="2.4"/>
+                        <path d="M16 18V27" stroke="#B08D57" stroke-width="2.4"/>
+                        <rect x="2" y="2" width="28" height="28" stroke="currentColor" stroke-width="1" stroke-opacity="0.4"/>
+                    </svg>
+                </div>
+                <div>
+                    <span class="brand-text-main">YUVASHAKTI</span>
+                    <span class="brand-text-sub">INDUSTRY LIMITED</span>
+                </div>
+            </a>
+
+            <!-- Center-Right Mega Dropdown Navigation (Opens Dedicated Pages) -->
+            <nav class="nav-primary" aria-label="Primary Navigation">
+                <!-- Dropdown 1: The Company -->
+                <div class="nav-item">
+                    <button class="nav-trigger">
+                        <span data-i18n="nav_company">The Company</span>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="dropdown-panel">
+                        <a href="#page/about" onclick="openSubPage('about', event)" class="dropdown-link" data-i18n="dd_about">About Us & Heritage <span>→</span></a>
+                        <a href="#page/leadership" onclick="openSubPage('leadership', event)" class="dropdown-link" data-i18n="dd_leader">Leadership & Director’s Desk <span>→</span></a>
+                        <a href="#page/ecosystem" onclick="openSubPage('ecosystem', event)" class="dropdown-link" data-i18n="dd_group">The YIL Ecosystem <span>→</span></a>
+                        <a href="#page/mca" onclick="openSubPage('mca', event)" class="dropdown-link" data-i18n="dd_mca">MCA Statutory Record <span>→</span></a>
+                        <a href="#page/careers" onclick="openSubPage('careers', event)" class="dropdown-link" data-i18n="dd_careers">Careers & Opportunities <span>→</span></a>
+                        <a href="#page/contact" onclick="openSubPage('contact', event)" class="dropdown-link" data-i18n="dd_contact">Contact Lucknow HQ <span>→</span></a>
+                    </div>
+                </div>
+
+                <!-- Dropdown 2: Expertise -->
+                <div class="nav-item">
+                    <button class="nav-trigger">
+                        <span data-i18n="nav_expertise">Expertise</span>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="dropdown-panel" style="min-width:320px;">
+                        <a href="#page/expertise-overview" onclick="openSubPage('expertise-overview', event)" class="dropdown-link" data-i18n="dd_exp_all">Expertise Overview <span>→</span></a>
+                        <a href="#page/civil-construction" onclick="openSubPage('civil-construction', event)" class="dropdown-link" data-i18n="dd_exp_1">Civil & Infrastructure Construction <span>→</span></a>
+                        <a href="#page/govt-tenders" onclick="openSubPage('govt-tenders', event)" class="dropdown-link" data-i18n="dd_exp_2">Government Tenders & Turnkey EPC <span>→</span></a>
+                        <a href="#page/import-export" onclick="openSubPage('import-export', event)" class="dropdown-link" data-i18n="dd_exp_3">Global Import & Export (DGFT) <span>→</span></a>
+                        <a href="#page/mining" onclick="openSubPage('mining', event)" class="dropdown-link" data-i18n="dd_exp_4">Mining & Mineral Operations <span>→</span></a>
+                        <a href="#page/psara-security" onclick="openSubPage('psara-security', event)" class="dropdown-link" data-i18n="dd_exp_5">PSARA Private Security Services <span>→</span></a>
+                        <a href="#page/it-governance" onclick="openSubPage('it-governance', event)" class="dropdown-link" data-i18n="dd_exp_6">IT Services & Digital Governance <span>→</span></a>
+                    </div>
+                </div>
+
+                <!-- Dropdown 3: Projects -->
+                <div class="nav-item">
+                    <button class="nav-trigger">
+                        <span data-i18n="nav_projects">Projects</span>
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                    </button>
+                    <div class="dropdown-panel">
+                        <a href="#page/ongoing-projects" onclick="openSubPage('ongoing-projects', event)" class="dropdown-link" data-i18n="dd_proj_on">Ongoing Mandates <span>→</span></a>
+                        <a href="#page/completed-projects" onclick="openSubPage('completed-projects', event)" class="dropdown-link" data-i18n="dd_proj_comp">Completed & Empaneled <span>→</span></a>
+                        <a href="#page/sectors-directory" onclick="openSubPage('sectors-directory', event)" class="dropdown-link" data-i18n="dd_sectors">Explore Sectors <span>→</span></a>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Far Right: Search, Language Toggle, Hamburger Menu -->
+            <div class="header-actions">
+                <button onclick="openSearchOverlay()" class="icon-action" aria-label="Search Portal" title="Search">
+                    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/>
+                    </svg>
+                </button>
+
+                <button onclick="toggleLanguage()" id="lang-btn" class="lang-pill" title="Switch Language">हिंदी</button>
+
+                <button onclick="openFullMenu()" class="hamburger-btn" aria-label="Open Menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line" style="width:72%; margin-left:auto;"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         DEDICATED FULL-PAGE VIEW CONTAINER (FOR ALL DROPDOWN ITEMS)
+         ===================================================================== -->
+    <main id="subpage-view" aria-live="polite">
+        <div class="subpage-hero">
+            <img id="sp-hero-img" src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80" alt="Yuvashakti Division Banner" class="subpage-hero-bg" onerror="this.style.display='none'">
+            <div class="container subpage-hero-inner">
+                <div class="subpage-breadcrumb">
+                    <button onclick="goHomePage()">← Back to Home</button>
+                    <span>/</span>
+                    <span id="sp-category">The Company</span>
+                    <span>/</span>
+                    <span id="sp-crumb-title" style="color:#FFFFFF;">About Us</span>
+                </div>
+                <span id="sp-code" class="eyebrow">YIL // CORPORATE PROFILE</span>
+                <h1 id="sp-title" class="sec-heading" style="color:#FFFFFF; max-width:860px;">About Us & Heritage</h1>
+                <p id="sp-subtitle" style="margin-top:1.15rem; color:rgba(255,255,255,0.82); max-width:680px; font-size:1.05rem;"></p>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="subpage-grid">
+                <div id="sp-main-content"></div>
+
+                <aside style="display:flex; flex-direction:column; gap:1.5rem;">
+                    <div class="subpage-card">
+                        <span class="eyebrow" style="margin-bottom:0.4rem;">Statutory Credential</span>
+                        <div style="font-weight:700; font-size:1.05rem;">Yuvashakti Industry Limited</div>
+                        <div style="font-family:var(--font-mono); font-size:0.78rem; color:var(--text-muted); margin-top:0.35rem;">
+                            CIN: U41001UP2025PLC232765<br>
+                            ROC Uttar Pradesh I • Inc. 14 Sep 2025<br>
+                            HQ: Lucknow, Uttar Pradesh
+                        </div>
+                        <div style="margin-top:1.25rem; display:flex; flex-direction:column; gap:0.65rem;">
+                            <button onclick="openDocketDrawer()" class="ecc-link-btn-dark" style="width:100%; justify-content:center; background:#141619; color:#FFFFFF;">
+                                Submit Mandate Brief →
+                            </button>
+                            <button onclick="openDirectWhatsApp()" class="ecc-link-btn-dark" style="width:100%; justify-content:center;">
+                                WhatsApp Lucknow Desk
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="subpage-card">
+                        <span class="eyebrow" style="margin-bottom:0.4rem;">Quick Navigation</span>
+                        <div id="sp-related-links" style="display:flex; flex-direction:column; gap:0.55rem; margin-top:0.75rem;"></div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- =====================================================================
+         HOME VIEW WRAPPER
+         ===================================================================== -->
+    <div id="home-view">
+
+    <!-- =====================================================================
+         2. FULL-BLEED ARCHITECTURAL HERO SLIDER (EXACT ECC SLIDES & RAIL)
+         ===================================================================== -->
+    <section id="top" class="hero-section">
+        <!-- Real Construction & Infrastructure Photography Hero Slides -->
+        <div class="hero-slides-bg">
+            <!-- Slide 1: High-Rise Skyline & Tower Cranes at Golden Hour -->
+            <div id="hero-bg-0" class="hero-slide-layer active">
+                <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80" alt="High-rise commercial building construction with cranes" onerror="this.style.display='none'">
+            </div>
+
+            <!-- Slide 2: Highway, Bridge & Civil Infrastructure Engineering -->
+            <div id="hero-bg-1" class="hero-slide-layer">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80" alt="Architectural civil infrastructure and bridge engineering" onerror="this.style.display='none'">
+            </div>
+
+            <!-- Slide 3: Global Container Port Logistics & Industrial Operations -->
+            <div id="hero-bg-2" class="hero-slide-layer">
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=80" alt="Global container port and industrial logistics operations" onerror="this.style.display='none'">
+            </div>
+        </div>
+
+        <div class="hero-scrim"></div>
+
+        <!-- Hero Foreground Content + Vertical Counter Rail -->
+        <div class="container hero-content-wrap">
+            <div class="hero-grid">
+                <div>
+                    <div class="hero-cin-tag">
+                        <span>CIN: U41001UP2025PLC232765 • LUCKNOW, INDIA</span>
+                    </div>
+
+                    <h1 id="hero-headline" class="hero-headline">
+                        Building India’s multi-sector industrial backbone
+                    </h1>
+
+                    <p id="hero-subcopy" class="hero-subcopy">
+                        Yuvashakti Industry Limited delivers turnkey civil infrastructure, GeM & government tenders, global import-export logistics, scientific mining, PSARA security, and digital governance.
+                    </p>
+
+                    <div style="display:flex; flex-wrap:wrap; gap:1rem;">
+                        <a id="hero-cta-link" href="#welcome" class="ecc-link-btn">
+                            <span data-i18n="hero_read_more">Read more</span>
+                            <span>→</span>
+                        </a>
+                        <button onclick="openDocketDrawer()" class="ecc-link-btn" style="border-color:var(--accent-bronze); color:#E6C792;">
+                            <span data-i18n="hero_docket">Submit Mandate Brief</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Vertical Slide Counter & Arrows -->
+                <div class="hero-rail">
+                    <div class="slide-counter">
+                        <strong id="hero-idx">01</strong>
+                        <span>/ 03</span>
+                    </div>
+                    <div class="rail-arrows">
+                        <button onclick="prevHeroSlide()" class="rail-arrow-btn" aria-label="Previous Slide">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+                        </button>
+                        <button onclick="nextHeroSlide()" class="rail-arrow-btn" aria-label="Next Slide">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Statutory Bar -->
+        <div class="hero-bottom-bar">
+            <div class="container hero-ticker-row">
+                <div>ROC UTTAR PRADESH I • INCORPORATED 14 SEPTEMBER 2025 • PUBLIC LIMITED</div>
+                <div style="display:flex; gap:1.5rem;">
+                    <span style="cursor:pointer; color:#E6C792;" onclick="openMcaModal()">VERIFY MCA CREDENTIALS ↗</span>
+                    <span style="cursor:pointer;" onclick="openSetupModal()">⚙ DOMAIN CONTACT SETUP</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. 'WELCOME' / HERITAGE & KEY METRICS SECTION (EXACT ECC ASYMMETRIC GRID)
+         ===================================================================== -->
+    <section id="welcome" class="section-pad">
+        <div class="container">
+            <div class="welcome-grid">
+                <!-- Left Column: Story, Buttons & 3 Key Metrics -->
+                <div>
+                    <span class="eyebrow" data-i18n="welcome_eyebrow">Welcome</span>
+                    <h2 class="sec-heading" data-i18n="welcome_title">
+                        Defining multi-sector excellence across India
+                    </h2>
+
+                    <p style="margin-top:1.75rem; color:var(--text-body); font-size:1.02rem;" data-i18n="welcome_p1">
+                        Incorporated in Lucknow, Uttar Pradesh under the Registrar of Companies (ROC Uttar Pradesh I, CIN: U41001UP2025PLC232765), Yuvashakti Industry Limited (YIL) was established with a singular mandate: to unite high-precision infrastructure engineering with transparent public procurement and global trade execution.
+                    </p>
+
+                    <p style="margin-top:1.15rem; color:var(--text-body); font-size:0.98rem;" data-i18n="welcome_p2">
+                        Operating across six integrated divisions—Civil Construction, Government Turnkey Tenders, Global Import-Export, Mining & Mineral Operations, PSARA Private Security, and IT Digital Governance—we deliver disciplined, end-to-end execution for government ministries, PSUs, and private enterprises.
+                    </p>
+
+                    <div class="story-actions">
+                        <button onclick="openMcaModal()" class="ecc-link-btn-dark">
+                            <span data-i18n="btn_story">Our Statutory Profile</span>
+                            <span>→</span>
+                        </button>
+                        <button onclick="openSubPage('leadership', event)" class="ecc-link-btn-dark" style="border-color:var(--border-light);">
+                            <span data-i18n="btn_leadership">Leadership & Board</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+
+                    <!-- 3 Minimalist Counter Blocks -->
+                    <div class="metrics-row">
+                        <div>
+                            <div class="metric-num">2025</div>
+                            <div class="metric-lbl" data-i18n="m1_lbl">Incorporated • ROC Uttar Pradesh I (Lucknow)</div>
+                        </div>
+                        <div>
+                            <div class="metric-num">06</div>
+                            <div class="metric-lbl" data-i18n="m2_lbl">Integrated Core Industrial & Service Verticals</div>
+                        </div>
+                        <div>
+                            <div class="metric-num">100%</div>
+                            <div class="metric-lbl" data-i18n="m3_lbl">GeM, DGFT IEC, PSARA & GFR Bid Readiness</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Structural Construction Site Photography + Compliance Badges -->
+                <div>
+                    <div class="arch-frame">
+                        <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80" alt="Structural concrete construction and engineering site" onerror="this.style.display='none'">
+                        <div class="arch-frame-overlay">
+                            <div style="display:flex; justify-content:space-between; align-items:center;">
+                                <span style="font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.16em; color:#E6C792; background:rgba(16,18,22,0.82); padding:0.35rem 0.7rem;">YIL // INFRASTRUCTURE & EPC</span>
+                                <span style="font-family:var(--font-mono); font-size:0.7rem; color:#FFFFFF; background:rgba(16,18,22,0.82); padding:0.35rem 0.7rem;">CLASS-A EXECUTION</span>
+                            </div>
+                            <div style="border-left:2px solid var(--accent-bronze); padding-left:0.9rem;">
+                                <div style="font-size:1.05rem; font-weight:600; color:#FFFFFF;">Integrated Engineering & Turnkey Delivery</div>
+                                <div style="font-family:var(--font-mono); font-size:0.72rem; color:rgba(255,255,255,0.78); margin-top:0.2rem;">HQ: LUCKNOW, UTTAR PRADESH • 26.8467° N, 80.9462° E</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="cert-strip">
+                        <div class="cert-box">
+                            <div style="width:36px; height:36px; background:var(--bg-offwhite); display:flex; align-items:center; justify-content:center; font-weight:800; color:var(--accent-bronze-dark); font-size:0.75rem;">ISO</div>
+                            <div>
+                                <div style="font-size:0.82rem; font-weight:700;">Quality & HSE Aligned</div>
+                                <div style="font-size:0.72rem; color:var(--text-muted);">ISO 9001 • 14001 • 45001</div>
+                            </div>
+                        </div>
+                        <div class="cert-box">
+                            <div style="width:36px; height:36px; background:var(--bg-offwhite); display:flex; align-items:center; justify-content:center; font-weight:800; color:var(--accent-bronze-dark); font-size:0.75rem;">MCA</div>
+                            <div>
+                                <div style="font-size:0.82rem; font-weight:700;">Public Limited Entity</div>
+                                <div style="font-size:0.72rem; color:var(--text-muted);">U41001UP2025PLC232765</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. 'EXPERTISE' 3-COLUMN ARCHITECTURAL CARDS (EXACT ECC SECTION)
+         ===================================================================== -->
+    <section id="expertise" class="section-pad" style="background:var(--bg-offwhite); border-top:1px solid var(--border-light); border-bottom:1px solid var(--border-light);">
+        <div class="container">
+            <div class="expertise-header">
+                <div style="max-width:680px;">
+                    <span class="eyebrow" data-i18n="exp_eyebrow">Expertise</span>
+                    <h2 class="sec-heading" data-i18n="exp_title">
+                        Precision Engineering, Lifetime of Excellence
+                    </h2>
+                    <p style="margin-top:1rem; color:var(--text-body); font-size:0.98rem;" data-i18n="exp_intro">
+                        Backed by institutional governance and multi-disciplinary engineering teams, Yuvashakti Industry Limited executes complex mandates across six core business verticals.
+                    </p>
+                </div>
+                <button onclick="openDocketDrawer()" class="ecc-link-btn-dark">
+                    <span data-i18n="exp_more_btn">Request Capability Dossier</span>
+                    <span>→</span>
+                </button>
+            </div>
+
+            <!-- 2 Clean Tabs to browse all 6 Verticals in ECC's signature 3-column layout -->
+            <div class="expertise-tabs">
+                <button id="tab-exp-core" onclick="switchExpertiseTab('core')" class="exp-tab active" data-i18n="tab_core">
+                    01 – 03 • Infrastructure, Tenders & Global EXIM
+                </button>
+                <button id="tab-exp-allied" onclick="switchExpertiseTab('allied')" class="exp-tab" data-i18n="tab_allied">
+                    04 – 06 • Mining, PSARA Security & IT Governance
+                </button>
+            </div>
+
+            <div id="expertise-grid" class="cards-3-grid"></div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. 'SECTORS' INTERACTIVE EXPANDABLE STRIP (EXACT ECC SHOWCASE)
+         ===================================================================== -->
+    <section id="sectors" class="section-pad">
+        <div class="container">
+            <div class="expertise-header" style="margin-bottom:1.5rem;">
+                <div style="max-width:660px;">
+                    <span class="eyebrow" data-i18n="sec_eyebrow">Sectors</span>
+                    <h2 class="sec-heading" data-i18n="sec_title">Innovation has no limits.</h2>
+                    <p style="margin-top:0.85rem; color:var(--text-body); font-size:0.98rem;" data-i18n="sec_intro">
+                        Hover or select any operational sector below to explore how Yuvashakti Industry Limited delivers turnkey contracting, trade logistics, and managed security across India.
+                    </p>
+                </div>
+                <a href="#projects" class="ecc-link-btn-dark">
+                    <span data-i18n="sec_more_btn">Explore Portfolio</span>
+                    <span>→</span>
+                </a>
+            </div>
+
+            <!-- Interactive Horizontal Accordion Strip -->
+            <div class="sectors-strip" id="sectors-strip"></div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. 'LATEST PROJECTS' PORTFOLIO SECTION (EXACT ECC TABS + 3-COL GRID)
+         ===================================================================== -->
+    <section id="projects" class="section-pad" style="background:var(--bg-offwhite); border-top:1px solid var(--border-light);">
+        <div class="container">
+            <span class="eyebrow" data-i18n="proj_eyebrow">Latest Projects</span>
+            <h2 class="sec-heading" data-i18n="proj_title">Crafting the Future, Honoring the Past</h2>
+
+            <div class="portfolio-controls">
+                <div class="status-tabs">
+                    <button id="status-tab-Ongoing" onclick="filterPortfolioStatus('Ongoing')" class="status-tab active" data-i18n="tab_ongoing">Ongoing Mandates</button>
+                    <button id="status-tab-Completed" onclick="filterPortfolioStatus('Completed')" class="status-tab" data-i18n="tab_completed">Completed & Empaneled</button>
+                </div>
+
+                <div style="display:flex; flex-wrap:wrap; gap:0.5rem;" id="portfolio-sector-pills">
+                    <button onclick="filterPortfolioSector('All')" data-psec="All" class="lang-pill" style="background:var(--text-dark); color:#FFFFFF;">All</button>
+                    <button onclick="filterPortfolioSector('Civil Infrastructure')" data-psec="Civil Infrastructure" class="lang-pill">Civil Infra</button>
+                    <button onclick="filterPortfolioSector('Government Tenders')" data-psec="Government Tenders" class="lang-pill">Govt Tenders</button>
+                    <button onclick="filterPortfolioSector('Global Import-Export')" data-psec="Global Import-Export" class="lang-pill">Import-Export</button>
+                    <button onclick="filterPortfolioSector('Mining & Minerals')" data-psec="Mining & Minerals" class="lang-pill">Mining</button>
+                    <button onclick="filterPortfolioSector('PSARA Security')" data-psec="PSARA Security" class="lang-pill">Security</button>
+                    <button onclick="filterPortfolioSector('IT & Digital Gov')" data-psec="IT & Digital Gov" class="lang-pill">IT Services</button>
+                </div>
+            </div>
+
+            <div id="portfolio-grid" class="cards-3-grid"></div>
+
+            <div style="margin-top:3rem; text-align:center;">
+                <button onclick="openDocketDrawer()" class="ecc-link-btn-dark">
+                    <span data-i18n="proj_all_btn">Request Full Credential & BOQ Dossier</span>
+                    <span>→</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. 'THE GROUP' ECOSYSTEM (DARK CHARCOAL ECC SECTION)
+         ===================================================================== -->
+    <section id="group" class="section-pad group-section">
+        <div class="container">
+            <div class="group-grid">
+                <div>
+                    <span class="eyebrow" data-i18n="grp_eyebrow">The Group</span>
+                    <h2 class="sec-heading" style="color:#FFFFFF;" data-i18n="grp_title">
+                        Within the diverse Yuvashakti ecosystem, we deliver end-to-end capability.
+                    </h2>
+                    <p style="margin-top:1.5rem; color:rgba(255,255,255,0.72); font-size:0.98rem;" data-i18n="grp_desc">
+                        Our integrated operating divisions work in concert—supplying aggregates from our mining network to our highway projects, securing sites with our PSARA workforce, and digitizing operations through our IT governance wing.
+                    </p>
+                    <div style="margin-top:2.25rem;">
+                        <button onclick="openMcaModal()" class="ecc-link-btn">
+                            <span data-i18n="grp_btn">Inspect Corporate Structure</span>
+                            <span>→</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="group-cards-2col" id="group-divisions-grid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         8. 'BUILD YOUR CAREER' & MANDATE INQUIRY SPLIT BANNER
+         ===================================================================== -->
+    <section id="careers" class="section-pad">
+        <div class="container">
+            <div class="career-split">
+                <div class="career-left">
+                    <span class="eyebrow" data-i18n="car_eyebrow">Build Your Career</span>
+                    <h2 class="sec-heading" style="font-size:clamp(1.75rem, 3vw, 2.55rem);" data-i18n="car_title">
+                        Your Next Opportunity Starts Here
+                    </h2>
+                    <p style="margin-top:1rem; color:var(--text-body); max-width:520px;" data-i18n="car_desc">
+                        Join a fast-scaling public limited enterprise in Lucknow & across India. We invite civil engineers, GeM procurement specialists, EXIM trade managers, mining geologists, PSARA supervisors, and full-stack software architects.
+                    </p>
+                    <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:2rem;">
+                        <button onclick="openCareerModal()" class="ecc-link-btn-dark">
+                            <span data-i18n="car_apply">Apply Now</span>
+                            <span>→</span>
+                        </button>
+                        <a id="career-mail-link" href="mailto:desk@yuvashaktiindustry.com?subject=Career%20Application%20-%20YIL" class="ecc-link-btn-dark" style="border-color:var(--border-light);">
+                            <span data-i18n="car_email">Email Us</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="career-right">
+                    <img src="https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1600&q=80" alt="Structural steel construction background" class="career-right-bg" onerror="this.style.display='none'">
+                    <div style="position:relative; z-index:2;">
+                        <span class="eyebrow" data-i18n="inq_eyebrow">Project & Tender Desk</span>
+                        <h3 style="font-size:1.65rem; font-weight:600; line-height:1.25; margin-bottom:0.85rem;" data-i18n="inq_title">
+                            Initiate a Tender JV, EPC Inquiry, or Trade Order
+                        </h3>
+                        <p style="font-size:0.9rem; color:rgba(255,255,255,0.82); margin-bottom:1.75rem;" data-i18n="inq_desc">
+                            Generate an official timestamped Yuvashakti Reference Docket Slip and transmit your requirements directly to our Lucknow headquarters or WhatsApp desk.
+                        </p>
+                        <div style="display:flex; flex-wrap:wrap; gap:0.85rem;">
+                            <button onclick="openDocketDrawer()" class="ecc-link-btn" style="background:#FFFFFF; color:var(--text-dark); border-color:#FFFFFF;">
+                                <span data-i18n="inq_btn">Generate Reference Slip</span>
+                                <span>→</span>
+                            </button>
+                            <button onclick="openDirectWhatsApp()" class="ecc-link-btn" style="border-color:var(--accent-bronze); color:#E6C792;">
+                                <span>WhatsApp Desk</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         9. ECC-STYLE ARCHITECTURAL FOOTER
+         ===================================================================== -->
+    <footer class="ecc-footer">
+        <div class="container">
+            <div class="footer-top">
+                <div>
+                    <div style="font-size:0.76rem; letter-spacing:0.16em; text-transform:uppercase; color:var(--accent-bronze); margin-bottom:0.5rem;">
+                        Stay Connected • Lucknow HQ
+                    </div>
+                    <div style="font-size:1.15rem; font-weight:600;">
+                        Yuvashakti Industry Limited <span style="font-family:var(--font-mono); font-size:0.82rem; color:rgba(255,255,255,0.65);">(CIN: U41001UP2025PLC232765)</span>
+                    </div>
+                </div>
+
+                <!-- Newsletter / Tender Bulletin Subscription -->
+                <form onsubmit="subscribeBulletin(event)" class="newsletter-form">
+                    <input type="email" id="news-email" required placeholder="Subscribe to Tender & Corporate Bulletin" class="newsletter-input">
+                    <button type="submit" class="newsletter-submit">Send</button>
+                </form>
+
+                <a href="#top" style="font-size:0.82rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.8);">
+                    Back to top ↑
+                </a>
+            </div>
+
+            <div class="footer-links-row">
+                <nav class="footer-nav">
+                    <a href="#welcome">About</a>
+                    <a href="#expertise">Expertise</a>
+                    <a href="#sectors">Sectors</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#group">The Group</a>
+                    <a href="#careers">Careers</a>
+                    <a href="javascript:void(0)" onclick="openMcaModal()">MCA Verification</a>
+                    <a href="javascript:void(0)" onclick="openDocketDrawer()">Contact</a>
+                </nav>
+
+                <div style="font-family:var(--font-mono); font-size:0.76rem; color:rgba(255,255,255,0.7);">
+                    <span id="footer-address">Gomti Nagar, Lucknow, Uttar Pradesh – 226010</span>
+                </div>
+            </div>
+
+            <div class="footer-legal">
+                <div>Yuvashakti Industry Limited (CIN: U41001UP2025PLC232765). All Rights Reserved. © 2026.</div>
+                <div style="display:flex; gap:1.5rem;">
+                    <a href="javascript:void(0)" onclick="openMcaModal()">ROC Uttar Pradesh I</a>
+                    <a href="javascript:void(0)" onclick="openMcaModal()">Governance Charter</a>
+                    <a href="javascript:void(0)" onclick="openSetupModal()">Domain Config</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    </div><!-- End #home-view -->
+
+    <!-- Full-Screen Architectural Menu Overlay -->
+    <div id="fullscreen-menu" class="fullscreen-menu" role="dialog" aria-modal="true" aria-label="Full Navigation Menu">
+        <div class="container" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.12); padding-bottom:1.15rem;">
+            <div>
+                <span class="brand-text-main">YUVASHAKTI</span>
+                <span class="brand-text-sub">INDUSTRY LIMITED</span>
+            </div>
+            <button onclick="closeFullMenu()" style="color:#FFFFFF; font-size:0.85rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; padding:0.5rem 0.85rem; border:1px solid rgba(255,255,255,0.3);">
+                Close ✕
+            </button>
+        </div>
+
+        <div class="container" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:2.25rem; margin:auto; padding-top:1.5rem;">
+            <div style="display:flex; flex-direction:column; gap:1rem;">
+                <div class="mobile-nav-group">
+                    <div class="mobile-nav-heading">The Company</div>
+                    <div class="mobile-nav-links">
+                        <a href="#page/about" onclick="closeFullMenu(); openSubPage('about', event);">About Us & Heritage</a>
+                        <a href="#page/leadership" onclick="closeFullMenu(); openSubPage('leadership', event);">Leadership & Director’s Desk</a>
+                        <a href="#page/ecosystem" onclick="closeFullMenu(); openSubPage('ecosystem', event);">The YIL Ecosystem</a>
+                        <a href="#page/mca" onclick="closeFullMenu(); openSubPage('mca', event);">MCA Statutory Record</a>
+                        <a href="#page/careers" onclick="closeFullMenu(); openSubPage('careers', event);">Careers & Opportunities</a>
+                        <a href="#page/contact" onclick="closeFullMenu(); openSubPage('contact', event);">Contact Lucknow HQ</a>
+                    </div>
+                </div>
+
+                <div class="mobile-nav-group">
+                    <div class="mobile-nav-heading">Expertise (6 Divisions)</div>
+                    <div class="mobile-nav-links">
+                        <a href="#page/expertise-overview" onclick="closeFullMenu(); openSubPage('expertise-overview', event);">Expertise Overview</a>
+                        <a href="#page/civil-construction" onclick="closeFullMenu(); openSubPage('civil-construction', event);">01. Civil & Infrastructure</a>
+                        <a href="#page/govt-tenders" onclick="closeFullMenu(); openSubPage('govt-tenders', event);">02. Government Tenders & EPC</a>
+                        <a href="#page/import-export" onclick="closeFullMenu(); openSubPage('import-export', event);">03. Global Import & Export</a>
+                        <a href="#page/mining" onclick="closeFullMenu(); openSubPage('mining', event);">04. Mining & Minerals</a>
+                        <a href="#page/psara-security" onclick="closeFullMenu(); openSubPage('psara-security', event);">05. PSARA Private Security</a>
+                        <a href="#page/it-governance" onclick="closeFullMenu(); openSubPage('it-governance', event);">06. IT & Digital Governance</a>
+                    </div>
+                </div>
+
+                <div class="mobile-nav-group" style="border-bottom:none;">
+                    <div class="mobile-nav-heading">Projects & Sectors</div>
+                    <div class="mobile-nav-links">
+                        <a href="#page/ongoing-projects" onclick="closeFullMenu(); openSubPage('ongoing-projects', event);">Ongoing Mandates</a>
+                        <a href="#page/completed-projects" onclick="closeFullMenu(); openSubPage('completed-projects', event);">Completed & Empaneled</a>
+                        <a href="#page/sectors-directory" onclick="closeFullMenu(); openSubPage('sectors-directory', event);">Explore Sectors</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="border-top:1px solid rgba(255,255,255,0.14); padding-top:1.5rem; display:flex; flex-direction:column; justify-content:center; gap:1.1rem;">
+                <span class="eyebrow">Registered Office</span>
+                <div style="font-size:1.05rem; font-weight:600;">Lucknow Headquarters, Uttar Pradesh</div>
+                <div style="font-family:var(--font-mono); font-size:0.78rem; color:rgba(255,255,255,0.72);">
+                    CIN: U41001UP2025PLC232765<br>
+                    ROC Uttar Pradesh I • Inc. 14 Sep 2025<br>
+                    Email: <span id="menu-email">desk@yuvashaktiindustry.com</span>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:0.5rem;">
+                    <button onclick="closeFullMenu(); openDocketDrawer();" class="ecc-link-btn" style="background:#FFFFFF; color:#141619;">Submit Inquiry →</button>
+                    <button onclick="closeFullMenu(); openMcaModal();" class="ecc-link-btn">MCA Record</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Live Search Overlay -->
+    <div id="search-overlay" class="overlay-mask" onclick="if(event.target===this) closeSearchOverlay()">
+        <div class="modal-card" style="max-width:740px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.25rem;">
+                <span class="eyebrow" style="margin:0;">Site-Wide Search</span>
+                <button onclick="closeSearchOverlay()" style="font-weight:700;">✕</button>
+            </div>
+            <input type="text" id="site-search-input" oninput="runSiteSearch()" placeholder="Search Civil Construction, GeM Tenders, Import-Export, Mining, PSARA Security, IT..." class="field-control" style="font-size:1.05rem; padding:1rem;">
+            <div id="site-search-results" style="margin-top:1.25rem; display:flex; flex-direction:column; gap:0.65rem;"></div>
+        </div>
+    </div>
+
+    <!-- Mandate & Reference Docket Drawer -->
+    <div id="docket-overlay" class="overlay-mask" onclick="if(event.target===this) closeDocketDrawer()">
+        <div class="drawer-right">
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:1rem; border-bottom:1px solid var(--border-light); margin-bottom:1.5rem;">
+                <div>
+                    <span class="eyebrow" style="margin:0;">Lucknow HQ Desk</span>
+                    <h3 style="font-size:1.35rem; font-weight:600;">Mandate & Reference Slip</h3>
+                </div>
+                <button onclick="closeDocketDrawer()" style="font-size:1.1rem; font-weight:700;">✕</button>
+            </div>
+
+            <div style="display:flex; flex-direction:column; gap:1rem;">
+                <div>
+                    <label class="field-label">Division / Vertical</label>
+                    <select id="dk-sector" onchange="refreshDocketPreview()" class="field-control">
+                        <option value="Civil & Infrastructure Construction">Civil & Infrastructure Construction</option>
+                        <option value="Government Tenders & Turnkey EPC">Government Tenders & Turnkey EPC</option>
+                        <option value="Global Import & Export (DGFT)">Global Import & Export (DGFT)</option>
+                        <option value="Mining & Mineral Operations">Mining & Mineral Operations</option>
+                        <option value="PSARA Private Security Services">PSARA Private Security Services</option>
+                        <option value="IT Services & Digital Governance">IT Services & Digital Governance</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="field-label">Organization / Department Name</label>
+                    <input type="text" id="dk-org" oninput="refreshDocketPreview()" placeholder="e.g., UP PWD / Global Trade Partner" class="field-control">
+                </div>
+                <div>
+                    <label class="field-label">Contract Scale / Order Volume</label>
+                    <select id="dk-scale" onchange="refreshDocketPreview()" class="field-control">
+                        <option value="Tier-1 (₹25 Lakhs – ₹2.5 Cr)">Tier-1 (₹25 Lakhs – ₹2.5 Cr)</option>
+                        <option value="Tier-2 (₹2.5 Cr – ₹15 Cr)">Tier-2 (₹2.5 Cr – ₹15 Cr)</option>
+                        <option value="Mega Turnkey / Bulk Export (₹15 Cr+)">Mega Turnkey / Bulk Export (₹15 Cr+)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="field-label">Authorized Contact & Phone</label>
+                    <input type="text" id="dk-poc" oninput="refreshDocketPreview()" placeholder="+91 98XXX XXXXX | name@org.in" class="field-control">
+                </div>
+                <div>
+                    <label class="field-label">Project / Tender Brief</label>
+                    <textarea id="dk-notes" rows="3" oninput="refreshDocketPreview()" placeholder="Enter location, tender ID, commodity HSN, or manpower requirement..." class="field-control"></textarea>
+                </div>
+
+                <!-- Live Reference Slip Box -->
+                <div style="background:#141619; color:#FFFFFF; padding:1.25rem; margin-top:0.5rem; border-left:3px solid var(--accent-bronze);">
+                    <div style="display:flex; justify-content:space-between; font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-bronze); margin-bottom:0.5rem;">
+                        <span>OFFICIAL REFERENCE DOCKET</span>
+                        <span id="dk-id">YIL-2026-4910</span>
+                    </div>
+                    <div id="dk-summary-box" style="font-family:var(--font-mono); font-size:0.74rem; line-height:1.6; color:rgba(255,255,255,0.85);"></div>
+                </div>
+
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.65rem; margin-top:0.5rem;">
+                    <button onclick="copyDocketSlip()" class="ecc-link-btn-dark" style="justify-content:center; padding:0.75rem;">Copy Slip</button>
+                    <button onclick="sendDocketWhatsApp()" class="ecc-link-btn-dark" style="justify-content:center; padding:0.75rem; background:#141619; color:#FFFFFF;">Send WhatsApp →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MCA Statutory Verification & Leadership Modal -->
+    <div id="mca-modal" class="overlay-mask" onclick="if(event.target===this) closeMcaModal()">
+        <div class="modal-card">
+            <div style="display:flex; justify-content:space-between; align-items:flex-start; padding-bottom:1rem; border-bottom:1px solid var(--border-light);">
+                <div>
+                    <span class="eyebrow" style="margin:0;">Ministry of Corporate Affairs Record</span>
+                    <h3 id="modal-dynamic-title" style="font-size:1.5rem; font-weight:600; margin-top:0.25rem;">Yuvashakti Industry Limited</h3>
+                </div>
+                <button onclick="closeMcaModal()" style="font-weight:700; font-size:1.1rem;">✕</button>
+            </div>
+
+            <div id="modal-dynamic-body" style="padding:1.5rem 0; display:flex; flex-direction:column; gap:0.85rem; font-size:0.9rem;"></div>
+
+            <div style="display:flex; gap:0.75rem; padding-top:1rem; border-top:1px solid var(--border-light);">
+                <button onclick="copyPlain('U41001UP2025PLC232765')" class="ecc-link-btn-dark">Copy CIN</button>
+                <button onclick="closeMcaModal(); openDocketDrawer();" class="ecc-link-btn-dark" style="background:#141619; color:#FFFFFF;">Connect With Boardroom →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Career Application Modal -->
+    <div id="career-modal" class="overlay-mask" onclick="if(event.target===this) closeCareerModal()">
+        <div class="modal-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:1rem; border-bottom:1px solid var(--border-light);">
+                <div>
+                    <span class="eyebrow" style="margin:0;">Human Capital</span>
+                    <h3 style="font-size:1.4rem; font-weight:600;">Apply to Yuvashakti Industry Limited</h3>
+                </div>
+                <button onclick="closeCareerModal()" style="font-weight:700;">✕</button>
+            </div>
+            <form onsubmit="submitCareerForm(event)" style="padding-top:1.25rem; display:flex; flex-direction:column; gap:0.9rem;">
+                <div>
+                    <label class="field-label">Full Name *</label>
+                    <input type="text" id="car-name" required class="field-control">
+                </div>
+                <div>
+                    <label class="field-label">Target Division *</label>
+                    <select id="car-div" class="field-control">
+                        <option>Civil Engineering & Infrastructure</option>
+                        <option>GeM & Government Tender Cell</option>
+                        <option>Global Import-Export & Logistics</option>
+                        <option>Mining & Geology Operations</option>
+                        <option>PSARA Security Supervision</option>
+                        <option>IT & Digital Governance Engineering</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="field-label">Email & Phone *</label>
+                    <input type="text" id="car-contact" required placeholder="name@email.com | +91 98XXX XXXXX" class="field-control">
+                </div>
+                <button type="submit" class="ecc-link-btn-dark" style="background:#141619; color:#FFFFFF; justify-content:center;">Submit Application →</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Quick Domain Contact Setup Modal -->
+    <div id="setup-modal" class="overlay-mask" onclick="if(event.target===this) closeSetupModal()">
+        <div class="modal-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; padding-bottom:1rem; border-bottom:1px solid var(--border-light);">
+                <div>
+                    <span class="eyebrow" style="margin:0;">Live Deployment Setup</span>
+                    <h3 style="font-size:1.35rem; font-weight:600;">Configure Domain WhatsApp & HQ Details</h3>
+                </div>
+                <button onclick="closeSetupModal()" style="font-weight:700;">✕</button>
+            </div>
+            <div style="padding:1.25rem 0; display:flex; flex-direction:column; gap:0.9rem;">
+                <div>
+                    <label class="field-label">Official WhatsApp Number (Country Code + Digits, no +)</label>
+                    <input type="text" id="set-wa" value="919839000000" class="field-control">
+                </div>
+                <div>
+                    <label class="field-label">Official Corporate Email</label>
+                    <input type="email" id="set-email" value="desk@yuvashaktiindustry.com" class="field-control">
+                </div>
+                <div>
+                    <label class="field-label">Lucknow Headquarters Address</label>
+                    <input type="text" id="set-addr" value="Gomti Nagar, Lucknow, Uttar Pradesh – 226010" class="field-control">
+                </div>
+                <button onclick="saveDomainSetup()" class="ecc-link-btn-dark" style="background:#141619; color:#FFFFFF; justify-content:center;">Apply Configuration</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast-banner"></div>
+
+    <!-- =====================================================================
+         11. VANILLA JAVASCRIPT APPLICATION LOGIC
+         ===================================================================== -->
+    <script>
+        const CONFIG = {
+            whatsapp: "919839000000",
+            email: "desk@yuvashaktiindustry.com",
+            address: "Gomti Nagar, Lucknow, Uttar Pradesh – 226010"
+        };
+
+        let lang = 'en';
+        let heroSlideIdx = 0;
+        let currentExpTab = 'core';
+        let currentProjStatus = 'Ongoing';
+        let currentProjSector = 'All';
+
+        const heroSlides = [
+            {
+                en: {
+                    title: "Building India’s multi-sector industrial backbone",
+                    sub: "Yuvashakti Industry Limited delivers turnkey civil infrastructure, GeM & government tenders, global import-export logistics, scientific mining, PSARA security, and digital governance."
+                },
+                hi: {
+                    title: "भारत की बहु-क्षेत्रीय औद्योगिक नींव का निर्माण",
+                    sub: "युवाशक्ति इंडस्ट्री लिमिटेड टर्नकी सिविल इंफ्रास्ट्रक्चर, GeM व सरकारी टेंडर, वैश्विक इम्पोर्ट-एक्सपोर्ट, वैज्ञानिक खनन, PSARA सुरक्षा और डिजिटल गवर्नेंस सेवाएं प्रदान करता है।"
+                }
+            },
+            {
+                en: {
+                    title: "Precision execution across infrastructure, trade & governance",
+                    sub: "Incorporated under ROC Uttar Pradesh I (CIN: U41001UP2025PLC232765), uniting Class-A engineering standards with compliant public procurement and international maritime trade."
+                },
+                hi: {
+                    title: "इंफ्रास्ट्रक्चर, व्यापार और सुशासन में सटीक निष्पादन",
+                    sub: "ROC उत्तर प्रदेश I (CIN: U41001UP2025PLC232765) के अंतर्गत पंजीकृत, क्लास-A इंजीनियरिंग और पारदर्शी सरकारी खरीद का संगम।"
+                }
+            },
+            {
+                en: {
+                    title: "Six integrated divisions delivering turnkey excellence",
+                    sub: "From Lucknow headquarters to pan-India industrial corridors and global ports—engineered for scale, compliance, and long-term reliability."
+                },
+                hi: {
+                    title: "टर्नकी उत्कृष्टता प्रदान करने वाले छह एकीकृत प्रभाग",
+                    sub: "लखनऊ मुख्यालय से लेकर अखिल भारतीय औद्योगिक गलियारों और वैश्विक बंदरगाहों तक—विश्वास और गुणवत्ता का प्रतीक।"
+                }
+            }
+        ];
+
+        const expertiseData = {
+            core: [
+                {
+                    code: "DIV 01 // CIVIL & EPC",
+                    titleEn: "Civil & Infrastructure Construction",
+                    titleHi: "सिविल और इंफ्रास्ट्रक्चर निर्माण",
+                    descEn: "Execution of expressways, state highways, RCC bridges, smart townships, institutional campuses, and pre-engineered industrial complexes.",
+                    descHi: "एक्सप्रेसवे, राजमार्ग, RCC पुल, स्मार्ट टाउनशिप, संस्थागत परिसर और औद्योगिक वेयरहाउस का उच्च-गुणवत्ता निर्माण।",
+                    linkEn: "More on Civil Construction",
+                    linkHi: "सिविल निर्माण विवरण",
+                    sectorFilter: "Civil Infrastructure",
+                    img: "https://images.unsplash.com/photo-1590644365607-1c5a519a7a37?auto=format&fit=crop&w=900&q=80"
+                },
+                {
+                    code: "DIV 02 // GOVT TENDERS",
+                    titleEn: "Government Tenders & Turnkey EPC",
+                    titleHi: "सरकारी टेंडर और टर्नकी EPC",
+                    descEn: "End-to-end participation and execution of GeM portal bids, Central & State e-Procurement tenders, PSU contracts, and institutional supply mandates.",
+                    descHi: "GeM पोर्टल बिड्स, केंद्रीय एवं राज्य ई-प्रोक्योरमेंट टेंडर, PSU अनुबंध और टर्नकी आपूर्ति का संपूर्ण निष्पादन।",
+                    linkEn: "More on Govt. Tenders",
+                    linkHi: "सरकारी टेंडर विवरण",
+                    sectorFilter: "Government Tenders",
+                    img: "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80"
+                },
+                {
+                    code: "DIV 03 // GLOBAL EXIM",
+                    titleEn: "Global Import & Export (DGFT)",
+                    titleHi: "वैश्विक इम्पोर्ट और एक्सपोर्ट (DGFT)",
+                    descEn: "DGFT IEC-registered cross-border trade managing bulk agro-commodity exports, industrial machinery imports, and ICEGATE port logistics.",
+                    descHi: "DGFT IEC-पंजीकृत अंतर्राष्ट्रीय व्यापार—कृषि उत्पाद निर्यात, औद्योगिक मशीनरी आयात और बंदरगाह लॉजिस्टिक्स।",
+                    linkEn: "More on Import-Export",
+                    linkHi: "इम्पोर्ट-एक्सपोर्ट विवरण",
+                    sectorFilter: "Global Import-Export",
+                    img: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80"
+                }
+            ],
+            allied: [
+                {
+                    code: "DIV 04 // MINING",
+                    titleEn: "Mining & Mineral Operations",
+                    titleHi: "खनन और खनिज संचालन",
+                    descEn: "DGMS-compliant stone crushing units, highway-grade aggregate supply (10mm/20mm/WMM), industrial silica sourcing, and e-MM11 fleet logistics.",
+                    descHi: "DGMS-अनुपालित स्टोन क्रशिंग प्लांट, हाईवे एग्रीगेट आपूर्ति, औद्योगिक सिलिका और e-MM11 फ्लीट लॉजिस्टिक्स।",
+                    linkEn: "More on Mining",
+                    linkHi: "खनन प्रभाग विवरण",
+                    sectorFilter: "Mining & Minerals",
+                    img: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80"
+                },
+                {
+                    code: "DIV 05 // PSARA SECURITY",
+                    titleEn: "PSARA Private Security Services",
+                    titleHi: "PSARA निजी सुरक्षा सेवाएं",
+                    descEn: "PSARA-licensed, police-verified industrial guarding contingents, executive VIP protection, 24/7 QRT patrol, and facility management.",
+                    descHi: "PSARA-लाइसेंस प्राप्त, पुलिस-सत्यापित औद्योगिक सुरक्षा बल, VIP सुरक्षा, 24/7 QRT और फैसिलिटी मैनेजमेंट।",
+                    linkEn: "More on Private Security",
+                    linkHi: "निजी सुरक्षा विवरण",
+                    sectorFilter: "PSARA Security",
+                    img: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=900&q=80"
+                },
+                {
+                    code: "DIV 06 // IT & DIGITAL GOV",
+                    titleEn: "IT Services & Digital Governance",
+                    titleHi: "IT सेवाएं और डिजिटल गवर्नेंस",
+                    descEn: "Enterprise ERP systems, citizen-centric e-governance portals, AI-integrated surveillance command rooms, and CERT-In aligned cloud infrastructure.",
+                    descHi: "एंटरप्राइज ERP सिस्टम, नागरिक ई-गवर्नेंस पोर्टल, AI निगरानी कमांड रूम और सुरक्षित क्लाउड इंफ्रास्ट्रक्चर।",
+                    linkEn: "More on IT Services",
+                    linkHi: "IT सेवाएं विवरण",
+                    sectorFilter: "IT & Digital Gov",
+                    img: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+                }
+            ]
+        };
+
+        const sectorsList = [
+            {
+                num: "01", nameEn: "Civil Infrastructure", nameHi: "सिविल इंफ्रास्ट्रक्चर", filter: "Civil Infrastructure",
+                descEn: "Highways, RCC bridges, urban drainage, institutional buildings, and industrial townships executed to Class-A standards.",
+                descHi: "राजमार्ग, RCC पुल, शहरी ड्रेनेज और औद्योगिक टाउनशिप का निर्माण।",
+                img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80",
+                bg: "linear-gradient(135deg, #27221B 0%, #141619 100%)"
+            },
+            {
+                num: "02", nameEn: "Government Tenders", nameHi: "सरकारी टेंडर", filter: "Government Tenders",
+                descEn: "Turnkey GeM and e-Procurement contracts for State & Central departments, municipal corporations, and PSUs.",
+                descHi: "राज्य और केंद्रीय विभागों तथा PSU के लिए टर्नकी GeM और ई-प्रोक्योरमेंट अनुबंध।",
+                img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80",
+                bg: "linear-gradient(135deg, #1E252D 0%, #141619 100%)"
+            },
+            {
+                num: "03", nameEn: "Global Import-Export", nameHi: "वैश्विक इम्पोर्ट-एक्सपोर्ट", filter: "Global Import-Export",
+                descEn: "Cross-border agro-commodity exports and heavy industrial machinery imports connecting India with GCC & ASEAN hubs.",
+                descHi: "कृषि उत्पाद निर्यात और औद्योगिक मशीनरी आयात जो भारत को GCC और ASEAN से जोड़ता है।",
+                img: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80",
+                bg: "linear-gradient(135deg, #292318 0%, #141619 100%)"
+            },
+            {
+                num: "04", nameEn: "Mining & Minerals", nameHi: "खनन और खनिज", filter: "Mining & Minerals",
+                descEn: "Mechanized aggregate crushing, industrial silica & dolomite supply, and GPS-monitored bulk mineral transport.",
+                descHi: "मशीनीकृत स्टोन क्रशिंग, सिलिका आपूर्ति और GPS बल्क खनिज परिवहन।",
+                img: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80",
+                bg: "linear-gradient(135deg, #24211D 0%, #141619 100%)"
+            },
+            {
+                num: "05", nameEn: "PSARA Security", nameHi: "PSARA सुरक्षा", filter: "PSARA Security",
+                descEn: "Licensed industrial guarding, corporate perimeter defense, VIP PSOs, and 24/7 QRT rapid response.",
+                descHi: "लाइसेंस प्राप्त औद्योगिक सुरक्षा, VIP सुरक्षा और 24/7 QRT निगरानी।",
+                img: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=900&q=80",
+                bg: "linear-gradient(135deg, #1B2421 0%, #141619 100%)"
+            },
+            {
+                num: "06", nameEn: "IT & Digital Gov", nameHi: "IT और डिजिटल गवर्नेंस", filter: "IT & Digital Gov",
+                descEn: "Custom enterprise ERPs, e-governance workflows, smart surveillance control centers, and secure cloud ops.",
+                descHi: "कस्टम एंटरप्राइज ERP, ई-गवर्नेंस पोर्टल और स्मार्ट निगरानी कंट्रोल सेंटर।",
+                img: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80",
+                bg: "linear-gradient(135deg, #1A212B 0%, #141619 100%)"
+            }
+        ];
+
+        const portfolioData = [
+            {
+                id: "YIL-PRJ-01",
+                status: "Ongoing",
+                sector: "Civil Infrastructure",
+                client: "Uttar Pradesh Industrial Corridor",
+                title: "4-Lane Arterial Access Highway, RCC Box Culverts & Smart Drainage",
+                location: "Lucknow – Kanpur Belt, UP",
+                value: "₹52.40 Cr",
+                img: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80"
+            },
+            {
+                id: "YIL-PRJ-02",
+                status: "Ongoing",
+                sector: "Government Tenders",
+                client: "Urban Local Bodies Directorate (GeM)",
+                title: "Turnkey Supply, Installation & 5-Year AMC of Smart Solar High-Masts",
+                location: "Central & Eastern UP",
+                value: "₹18.60 Cr",
+                img: "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80"
+            },
+            {
+                id: "YIL-PRJ-03",
+                status: "Ongoing",
+                sector: "Global Import-Export",
+                client: "GCC Maritime Trade Mandate (DGFT IEC)",
+                title: "9,200 MT Export Consignment of Grade-A Agro Commodities & Grains",
+                location: "Mundra Port → Jebel Ali (UAE)",
+                value: "₹36.80 Cr",
+                img: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=900&q=80"
+            },
+            {
+                id: "YIL-PRJ-04",
+                status: "Ongoing",
+                sector: "Mining & Minerals",
+                client: "Infrastructure EPC Consortium",
+                title: "DGMS-Compliant Supply of 3.1 Lakh MT Crushed Aggregates (10/20mm/WMM)",
+                location: "Sonbhadra Cluster, UP",
+                value: "₹31.20 Cr",
+                img: "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=80"
+            },
+            {
+                id: "YIL-PRJ-05",
+                status: "Ongoing",
+                sector: "PSARA Security",
+                client: "Integrated Manufacturing & Logistics Parks",
+                title: "Deployment of 350 PSARA-Licensed Guards, QRT & CCTV Control Room",
+                location: "Lucknow & NCR Nodes",
+                value: "₹12.90 Cr/Yr",
+                img: "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=900&q=80"
+            },
+            {
+                id: "YIL-PRJ-06",
+                status: "Ongoing",
+                sector: "IT & Digital Gov",
+                client: "Institutional Governance Directorate",
+                title: "Unified e-Governance Workflow Portal & Fleet Telemetry Dashboard",
+                location: "Lucknow HQ, UP",
+                value: "₹11.40 Cr",
+                img: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80"
+            },
+            {
+                id: "YIL-EMP-07",
+                status: "Completed",
+                sector: "Government Tenders",
+                client: "Government e-Marketplace (GeM)",
+                title: "OEM & Turnkey Institutional Vendor Empanelment & Bid Readiness",
+                location: "Pan-India Procurement",
+                value: "Empaneled",
+                img: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&q=80"
+            },
+            {
+                id: "YIL-EMP-08",
+                status: "Completed",
+                sector: "Global Import-Export",
+                client: "DGFT & ICEGATE Customs EDI",
+                title: "International Importer-Exporter Registration & LC Trade Desk Setup",
+                location: "Mundra / JNPT / ICD Lucknow",
+                value: "Active IEC",
+                img: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80"
+            },
+            {
+                id: "YIL-EMP-09",
+                status: "Completed",
+                sector: "Civil Infrastructure",
+                client: "ROC Uttar Pradesh I (MCA)",
+                title: "Public Limited Corporate Incorporation & Statutory Governance Charter",
+                location: "Lucknow, Uttar Pradesh",
+                value: "U41001UP2025PLC232765",
+                img: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80"
+            }
+        ];
+
+        const groupDivisions = [
+            { code: "DIV 01", name: "YIL Civil & EPC Infra", desc: "Turnkey highways, bridges, PEB structures, and institutional construction." },
+            { code: "DIV 02", name: "YIL Public Procurement", desc: "GeM portal, State/Central e-Procurement tenders, and PSU turnkey contracts." },
+            { code: "DIV 03", name: "YIL Global EXIM", desc: "DGFT IEC bulk agro exports, industrial machinery imports, and customs logistics." },
+            { code: "DIV 04", name: "YIL Mining & Minerals", desc: "DGMS-compliant stone crushing, highway aggregates, and e-MM11 bulk logistics." },
+            { code: "DIV 05", name: "YIL PSARA Security", desc: "Police-verified industrial guarding, executive VIP protection, and 24/7 QRT." },
+            { code: "DIV 06", name: "YIL Digital & IT Gov", desc: "Enterprise ERPs, citizen e-governance portals, and AI surveillance control rooms." }
+        ];
+
+        const i18nDict = {
+            en: {
+                nav_company: "The Company",
+                nav_expertise: "Expertise",
+                nav_projects: "Projects",
+                dd_about: "About Us & Heritage",
+                dd_leader: "Leadership & Director’s Desk",
+                dd_group: "The YIL Ecosystem",
+                dd_mca: "MCA Statutory Record",
+                dd_careers: "Careers & Opportunities",
+                dd_contact: "Contact Lucknow HQ",
+                dd_exp_all: "Expertise Overview",
+                dd_exp_1: "Civil & Infrastructure Construction",
+                dd_exp_2: "Government Tenders & Turnkey EPC",
+                dd_exp_3: "Global Import & Export (DGFT)",
+                dd_exp_4: "Mining & Mineral Operations",
+                dd_exp_5: "PSARA Private Security Services",
+                dd_exp_6: "IT Services & Digital Governance",
+                dd_proj_on: "Ongoing Mandates",
+                dd_proj_comp: "Completed & Empaneled",
+                dd_sectors: "Explore Sectors",
+                hero_read_more: "Read more",
+                hero_docket: "Submit Mandate Brief",
+                welcome_eyebrow: "Welcome",
+                welcome_title: "Defining multi-sector excellence across India",
+                welcome_p1: "Incorporated in Lucknow, Uttar Pradesh under the Registrar of Companies (ROC Uttar Pradesh I, CIN: U41001UP2025PLC232765), Yuvashakti Industry Limited (YIL) was established with a singular mandate: to unite high-precision infrastructure engineering with transparent public procurement and global trade execution.",
+                welcome_p2: "Operating across six integrated divisions—Civil Construction, Government Turnkey Tenders, Global Import-Export, Mining & Mineral Operations, PSARA Private Security, and IT Digital Governance—we deliver disciplined, end-to-end execution for government ministries, PSUs, and private enterprises.",
+                btn_story: "Our Statutory Profile",
+                btn_leadership: "Leadership & Board",
+                m1_lbl: "Incorporated • ROC Uttar Pradesh I (Lucknow)",
+                m2_lbl: "Integrated Core Industrial & Service Verticals",
+                m3_lbl: "GeM, DGFT IEC, PSARA & GFR Bid Readiness",
+                exp_eyebrow: "Expertise",
+                exp_title: "Precision Engineering, Lifetime of Excellence",
+                exp_intro: "Backed by institutional governance and multi-disciplinary engineering teams, Yuvashakti Industry Limited executes complex mandates across six core business verticals.",
+                exp_more_btn: "Request Capability Dossier",
+                tab_core: "01 – 03 • Infrastructure, Tenders & Global EXIM",
+                tab_allied: "04 – 06 • Mining, PSARA Security & IT Governance",
+                sec_eyebrow: "Sectors",
+                sec_title: "Innovation has no limits.",
+                sec_intro: "Hover or select any operational sector below to explore how Yuvashakti Industry Limited delivers turnkey contracting, trade logistics, and managed security across India.",
+                sec_more_btn: "Explore Portfolio",
+                proj_eyebrow: "Latest Projects",
+                proj_title: "Crafting the Future, Honoring the Past",
+                tab_ongoing: "Ongoing Mandates",
+                tab_completed: "Completed & Empaneled",
+                proj_all_btn: "Request Full Credential & BOQ Dossier",
+                grp_eyebrow: "The Group",
+                grp_title: "Within the diverse Yuvashakti ecosystem, we deliver end-to-end capability.",
+                grp_desc: "Our integrated operating divisions work in concert—supplying aggregates from our mining network to our highway projects, securing sites with our PSARA workforce, and digitizing operations through our IT governance wing.",
+                grp_btn: "Inspect Corporate Structure",
+                car_eyebrow: "Build Your Career",
+                car_title: "Your Next Opportunity Starts Here",
+                car_desc: "Join a fast-scaling public limited enterprise in Lucknow & across India. We invite civil engineers, GeM procurement specialists, EXIM trade managers, mining geologists, PSARA supervisors, and full-stack software architects.",
+                car_apply: "Apply Now",
+                car_email: "Email Us",
+                inq_eyebrow: "Project & Tender Desk",
+                inq_title: "Initiate a Tender JV, EPC Inquiry, or Trade Order",
+                inq_desc: "Generate an official timestamped Yuvashakti Reference Docket Slip and transmit your requirements directly to our Lucknow headquarters or WhatsApp desk.",
+                inq_btn: "Generate Reference Slip"
+            },
+            hi: {
+                nav_company: "कंपनी परिचय",
+                nav_expertise: "विशेषज्ञता",
+                nav_projects: "प्रोजेक्ट्स",
+                dd_about: "हमारे बारे में और विरासत",
+                dd_leader: "नेतृत्व और निदेशक डेस्क",
+                dd_group: "YIL इकोसिस्टम",
+                dd_mca: "MCA वैधानिक रिकॉर्ड",
+                dd_careers: "करियर और अवसर",
+                dd_contact: "लखनऊ मुख्यालय संपर्क",
+                dd_exp_all: "विशेषज्ञता अवलोकन",
+                dd_exp_1: "सिविल और इंफ्रास्ट्रक्चर निर्माण",
+                dd_exp_2: "सरकारी टेंडर और टर्नकी EPC",
+                dd_exp_3: "वैश्विक इम्पोर्ट और एक्सपोर्ट (DGFT)",
+                dd_exp_4: "खनन और खनिज संचालन",
+                dd_exp_5: "PSARA निजी सुरक्षा सेवाएं",
+                dd_exp_6: "IT सेवाएं और डिजिटल गवर्नेंस",
+                dd_proj_on: "चालू प्रोजेक्ट्स (Ongoing)",
+                dd_proj_comp: "पूर्ण एवं सूचीबद्ध (Empaneled)",
+                dd_sectors: "प्रमुख क्षेत्र देखें",
+                hero_read_more: "और पढ़ें",
+                hero_docket: "प्रस्ताव स्लिप बनाएं",
+                welcome_eyebrow: "स्वागत है",
+                welcome_title: "भारत भर में बहु-क्षेत्रीय उत्कृष्टता की नई परिभाषा",
+                welcome_p1: "लखनऊ, उत्तर प्रदेश में रजिस्ट्रार ऑफ कंपनीज (ROC उत्तर प्रदेश I, CIN: U41001UP2025PLC232765) के अंतर्गत पंजीकृत, युवाशक्ति इंडस्ट्री लिमिटेड (YIL) की स्थापना उच्च-गुणवत्ता इंफ्रास्ट्रक्चर निर्माण, पारदर्शी सरकारी खरीद और वैश्विक व्यापार को एक साथ लाने के उद्देश्य से की गई है।",
+                welcome_p2: "छह एकीकृत प्रभागों—सिविल निर्माण, सरकारी टर्नकी टेंडर, वैश्विक इम्पोर्ट-एक्सपोर्ट, खनन, PSARA निजी सुरक्षा और IT डिजिटल गवर्नेंस—के माध्यम से हम सरकारी मंत्रालयों, PSU और कॉर्पोरेट भागीदारों को संपूर्ण समाधान प्रदान करते हैं।",
+                btn_story: "वैधानिक प्रोफ़ाइल",
+                btn_leadership: "नेतृत्व और बोर्ड",
+                m1_lbl: "पंजीकृत • ROC उत्तर प्रदेश I (लखनऊ)",
+                m2_lbl: "एकीकृत प्रमुख औद्योगिक एवं सेवा प्रभाग",
+                m3_lbl: "GeM, DGFT IEC, PSARA और GFR बिड तत्परता",
+                exp_eyebrow: "विशेषज्ञता",
+                exp_title: "सटीक इंजीनियरिंग, उत्कृष्टता की विरासत",
+                exp_intro: "संस्थागत सुशासन और अनुभवी इंजीनियरिंग टीमों के साथ, युवाशक्ति इंडस्ट्री लिमिटेड छह प्रमुख व्यावसायिक क्षेत्रों में जटिल परियोजनाओं का निष्पादन करता है।",
+                exp_more_btn: "क्षमता डोजियर प्राप्त करें",
+                tab_core: "01 – 03 • इंफ्रास्ट्रक्चर, टेंडर और ग्लोबल EXIM",
+                tab_allied: "04 – 06 • खनन, PSARA सुरक्षा और IT गवर्नेंस",
+                sec_eyebrow: "क्षेत्र (Sectors)",
+                sec_title: "नवाचार की कोई सीमा नहीं है।",
+                sec_intro: "नीचे किसी भी क्षेत्र को चुनें और देखें कि युवाशक्ति इंडस्ट्री लिमिटेड किस प्रकार टर्नकी कॉन्ट्रैक्टिंग, व्यापार लॉजिस्टिक्स और सुरक्षा सेवाएं प्रदान करता है।",
+                sec_more_btn: "पोर्टफोलियो देखें",
+                proj_eyebrow: "नवीनतम प्रोजेक्ट्स",
+                proj_title: "भविष्य का निर्माण, विश्वास का सम्मान",
+                tab_ongoing: "चालू प्रोजेक्ट्स",
+                tab_completed: "पूर्ण एवं सूचीबद्ध",
+                proj_all_btn: "संपूर्ण BOQ एवं क्रेडेंशियल डोजियर मांगें",
+                grp_eyebrow: "समूह (The Group)",
+                grp_title: "विविध युवाशक्ति इकोसिस्टम के भीतर संपूर्ण क्षमता।",
+                grp_desc: "हमारे सभी प्रभाग आपसी तालमेल से कार्य करते हैं—खनन नेटवर्क से राजमार्ग निर्माण को सामग्री, PSARA बल द्वारा साइट सुरक्षा और IT विंग द्वारा डिजिटल प्रबंधन।",
+                grp_btn: "कॉर्पोरेट संरचना देखें",
+                car_eyebrow: "अपना करियर बनाएं",
+                car_title: "आपका अगला अवसर यहीं से शुरू होता है",
+                car_desc: "लखनऊ और पूरे भारत में तेजी से बढ़ती पब्लिक लिमिटेड कंपनी से जुड़ें। सिविल इंजीनियर, GeM विशेषज्ञ, EXIM मैनेजर, खनन भूविज्ञानी, PSARA पर्यवेक्षक और सॉफ्टवेयर इंजीनियर आवेदन करें।",
+                car_apply: "अभी आवेदन करें",
+                car_email: "ईमेल भेजें",
+                inq_eyebrow: "प्रोजेक्ट और टेंडर डेस्क",
+                inq_title: "टेंडर JV, EPC पूछताछ या ट्रेड ऑर्डर शुरू करें",
+                inq_desc: "आधिकारिक टाइमस्टैम्प युक्त YIL रेफरेंस डॉकेट स्लिप जनरेट करें और सीधे लखनऊ मुख्यालय या WhatsApp डेस्क पर भेजें।",
+                inq_btn: "रेफरेंस स्लिप बनाएं"
+            }
+        };
+
+        // =====================================================================
+        // HEADER SCROLL TRANSITION & HERO SLIDER
+        // =====================================================================
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('ecc-header');
+            if (window.scrollY > 40) header.classList.add('scrolled');
+            else header.classList.remove('scrolled');
+        });
+
+        function renderHeroSlide() {
+            const slide = heroSlides[heroSlideIdx][lang];
+            const hEl = document.getElementById('hero-headline');
+            const sEl = document.getElementById('hero-subcopy');
+
+            hEl.style.opacity = '0';
+            hEl.style.transform = 'translateY(12px)';
+            setTimeout(() => {
+                hEl.textContent = slide.title;
+                sEl.textContent = slide.sub;
+                hEl.style.opacity = '1';
+                hEl.style.transform = 'translateY(0)';
+            }, 180);
+
+            document.getElementById('hero-idx').textContent = `0${heroSlideIdx + 1}`;
+            for (let i = 0; i < 3; i++) {
+                document.getElementById(`hero-bg-${i}`).classList.toggle('active', i === heroSlideIdx);
+            }
+        }
+
+        function nextHeroSlide() {
+            heroSlideIdx = (heroSlideIdx + 1) % heroSlides.length;
+            renderHeroSlide();
+        }
+
+        function prevHeroSlide() {
+            heroSlideIdx = (heroSlideIdx - 1 + heroSlides.length) % heroSlides.length;
+            renderHeroSlide();
+        }
+
+        // =====================================================================
+        // EXPERTISE, SECTORS STRIP, PORTFOLIO & GROUP RENDERERS
+        // =====================================================================
+        function switchExpertiseTab(tabKey) {
+            currentExpTab = tabKey;
+            document.getElementById('tab-exp-core').classList.toggle('active', tabKey === 'core');
+            document.getElementById('tab-exp-allied').classList.toggle('active', tabKey === 'allied');
+            renderExpertiseCards();
+        }
+
+        function renderExpertiseCards() {
+            const list = expertiseData[currentExpTab];
+            const grid = document.getElementById('expertise-grid');
+            grid.innerHTML = list.map(item => `
+                <article class="exp-card">
+                    <div class="exp-visual">
+                        <img src="${item.img}" alt="${item.titleEn}" onerror="this.style.display='none'">
+                        <span class="exp-visual-tag">${item.code}</span>
+                    </div>
+                    <div class="exp-body">
+                        <div>
+                            <h3 class="exp-title">${lang === 'en' ? item.titleEn : item.titleHi}</h3>
+                            <p class="exp-desc">${lang === 'en' ? item.descEn : item.descHi}</p>
+                        </div>
+                        <a href="#projects" onclick="filterPortfolioSector('${item.sectorFilter}')" class="inline-arrow-link">
+                            <span>${lang === 'en' ? item.linkEn : item.linkHi}</span>
+                            <span>→</span>
+                        </a>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function renderSectorsStrip() {
+            const strip = document.getElementById('sectors-strip');
+            strip.innerHTML = sectorsList.map((s, idx) => `
+                <div onclick="activateSectorPanel(this)" class="sector-panel ${idx === 0 ? 'active' : ''}">
+                    <div class="sector-panel-bg" style="background:${s.bg};">
+                        <img src="${s.img}" alt="${s.nameEn}" onerror="this.style.display='none'">
+                    </div>
+                    <div class="sector-panel-scrim"></div>
+                    <div class="sector-panel-content">
+                        <span class="sector-num">${s.num} // YIL SECTOR</span>
+                        <h3 class="sector-name">${lang === 'en' ? s.nameEn : s.nameHi}</h3>
+                        <div class="sector-extra">
+                            <p style="font-size:0.86rem; color:rgba(255,255,255,0.88); margin-bottom:0.9rem;">
+                                ${lang === 'en' ? s.descEn : s.descHi}
+                            </p>
+                            <a href="#projects" onclick="event.stopPropagation(); filterPortfolioSector('${s.filter}')" style="font-size:0.78rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#E6C792;">
+                                ${lang === 'en' ? 'View Mandates →' : 'प्रोजेक्ट्स देखें →'}
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function activateSectorPanel(el) {
+            document.querySelectorAll('.sector-panel').forEach(p => p.classList.remove('active'));
+            el.classList.add('active');
+        }
+
+        function filterPortfolioStatus(status) {
+            currentProjStatus = status;
+            document.getElementById('status-tab-Ongoing').classList.toggle('active', status === 'Ongoing');
+            document.getElementById('status-tab-Completed').classList.toggle('active', status === 'Completed');
+            renderPortfolioGrid();
+        }
+
+        function filterPortfolioSector(sector) {
+            currentProjSector = sector;
+            document.querySelectorAll('#portfolio-sector-pills button').forEach(btn => {
+                if (btn.dataset.psec === sector) {
+                    btn.style.background = 'var(--text-dark)';
+                    btn.style.color = '#FFFFFF';
+                } else {
+                    btn.style.background = 'transparent';
+                    btn.style.color = 'inherit';
+                }
+            });
+            renderPortfolioGrid();
+        }
+
+        function renderPortfolioGrid() {
+            const filtered = portfolioData.filter(p => {
+                const matchStatus = p.status === currentProjStatus;
+                const matchSector = currentProjSector === 'All' || p.sector === currentProjSector;
+                return matchStatus && matchSector;
+            });
+
+            const grid = document.getElementById('portfolio-grid');
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div style="grid-column:1/-1; padding:3rem; text-align:center; border:1px solid var(--border-light); background:#FFFFFF;">No mandates under this specific filter. Click "All" to view all ${currentProjStatus} mandates.</div>`;
+                return;
+            }
+
+            grid.innerHTML = filtered.map((p) => `
+                <article onclick="openDocketWithSector('${p.sector}', '${p.title}')" class="project-card">
+                    <div class="project-media">
+                        <img src="${p.img}" alt="${p.title}" onerror="this.style.display='none'">
+                        <span class="project-badge">${p.sector}</span>
+                    </div>
+                    <div class="project-meta">
+                        <div>
+                            <div class="project-client">${p.client}</div>
+                            <h3 class="project-title">${p.title}</h3>
+                        </div>
+                        <div class="project-foot">
+                            <span>${p.location}</span>
+                            <strong style="color:var(--text-dark); font-family:var(--font-mono);">${p.value}</strong>
+                        </div>
+                    </div>
+                </article>
+            `).join('');
+        }
+
+        function renderGroupEcosystem() {
+            const grid = document.getElementById('group-divisions-grid');
+            grid.innerHTML = groupDivisions.map(d => `
+                <div class="group-card">
+                    <div>
+                        <span style="font-family:var(--font-mono); font-size:0.7rem; color:var(--accent-bronze); letter-spacing:0.14em;">${d.code}</span>
+                        <h3 style="font-size:1.22rem; font-weight:600; margin:0.45rem 0 0.75rem;">${d.name}</h3>
+                        <p style="font-size:0.88rem; color:rgba(255,255,255,0.72); margin-bottom:1.5rem;">${d.desc}</p>
+                    </div>
+                    <button onclick="openDocketDrawer()" style="align-self:flex-start; font-size:0.78rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:#E6C792;">
+                        Connect With Division →
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        // =====================================================================
+        // BILINGUAL TOGGLE, SEARCH, DOCKET SLIP, MCA & MODALS
+        // =====================================================================
+        function toggleLanguage() {
+            lang = lang === 'en' ? 'hi' : 'en';
+            document.getElementById('lang-btn').textContent = lang === 'en' ? 'हिंदी' : 'ENGLISH';
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const k = el.getAttribute('data-i18n');
+                if (i18nDict[lang][k]) el.textContent = i18nDict[lang][k];
+            });
+
+            renderHeroSlide();
+            renderExpertiseCards();
+            renderSectorsStrip();
+            showToast(lang === 'en' ? 'Language: English' : 'भाषा: सरल हिंदी');
+        }
+
+        function openFullMenu() {
+            document.getElementById('fullscreen-menu').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeFullMenu() {
+            document.getElementById('fullscreen-menu').classList.remove('open');
+            document.body.style.overflow = '';
+        }
+
+        function openSearchOverlay() {
+            document.getElementById('search-overlay').classList.add('open');
+            document.getElementById('site-search-input').focus();
+            runSiteSearch();
+        }
+        function closeSearchOverlay() { document.getElementById('search-overlay').classList.remove('open'); }
+
+        function runSiteSearch() {
+            const q = document.getElementById('site-search-input').value.toLowerCase();
+            const results = portfolioData.filter(p =>
+                p.title.toLowerCase().includes(q) || p.sector.toLowerCase().includes(q) || p.client.toLowerCase().includes(q)
+            );
+            document.getElementById('site-search-results').innerHTML = results.slice(0, 5).map(r => `
+                <div onclick="closeSearchOverlay(); openDocketWithSector('${r.sector}', '${r.title}');" style="padding:0.85rem 1rem; border:1px solid var(--border-light); background:var(--bg-offwhite); cursor:pointer;">
+                    <div style="font-size:0.72rem; font-weight:700; color:var(--accent-bronze-dark); text-transform:uppercase;">${r.sector} • ${r.id}</div>
+                    <div style="font-weight:600; font-size:0.92rem;">${r.title}</div>
+                </div>
+            `).join('');
+        }
+
+        function openDocketDrawer() {
+            document.getElementById('docket-overlay').classList.add('open');
+            document.getElementById('dk-id').textContent = 'YIL-2026-' + Math.floor(1000 + Math.random() * 9000);
+            refreshDocketPreview();
+        }
+        function closeDocketDrawer() { document.getElementById('docket-overlay').classList.remove('open'); }
+
+        function openDocketWithSector(sectorLabel, refTitle) {
+            openDocketDrawer();
+            const sel = document.getElementById('dk-sector');
+            for (let i = 0; i < sel.options.length; i++) {
+                if (sel.options[i].value.toLowerCase().includes(sectorLabel.toLowerCase().split(' ')[0])) {
+                    sel.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('dk-notes').value = `Inquiry regarding: ${refTitle}`;
+            refreshDocketPreview();
+        }
+
+        function refreshDocketPreview() {
+            const id = document.getElementById('dk-id').textContent;
+            const sec = document.getElementById('dk-sector').value;
+            const org = document.getElementById('dk-org').value.trim() || 'Prospective Partner';
+            const scale = document.getElementById('dk-scale').value;
+            const poc = document.getElementById('dk-poc').value.trim() || 'Authorized Representative';
+            const ts = new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }) + ' IST';
+
+            document.getElementById('dk-summary-box').innerHTML = `
+                COMPANY: YUVASHAKTI INDUSTRY LIMITED (CIN: U41001UP2025PLC232765)<br>
+                DIVISION: ${sec}<br>
+                PARTNER: ${org}<br>
+                SCALE: ${scale}<br>
+                CONTACT: ${poc}<br>
+                ISSUED: ${ts}
+            `;
+        }
+
+        function buildDocketPlain() {
+            const id = document.getElementById('dk-id').textContent;
+            const sec = document.getElementById('dk-sector').value;
+            const org = document.getElementById('dk-org').value.trim() || 'Prospective Partner';
+            const scale = document.getElementById('dk-scale').value;
+            const poc = document.getElementById('dk-poc').value.trim() || 'Authorized Representative';
+            const notes = document.getElementById('dk-notes').value.trim() || 'Mandate Inquiry';
+            return [
+                "*YUVASHAKTI INDUSTRY LIMITED (YIL)*",
+                "CIN: U41001UP2025PLC232765 | Lucknow HQ",
+                "DOCKET ID: " + id,
+                "DIVISION: " + sec,
+                "PARTNER: " + org,
+                "SCALE: " + scale,
+                "CONTACT: " + poc,
+                "BRIEF: " + notes
+            ].join("\n");
+        }
+
+        function copyDocketSlip() {
+            copyPlain(buildDocketPlain());
+        }
+
+        function sendDocketWhatsApp() {
+            const text = encodeURIComponent(buildDocketPlain());
+            window.open(`https://wa.me/${CONFIG.whatsapp}?text=${text}`, '_blank');
+        }
+
+        function openDirectWhatsApp() {
+            const text = encodeURIComponent("Hello Yuvashakti Industry Limited (YIL), I would like to connect regarding a project / tender mandate.");
+            window.open(`https://wa.me/${CONFIG.whatsapp}?text=${text}`, '_blank');
+        }
+
+        function openMcaModal() {
+            document.getElementById('modal-dynamic-title').textContent = "Yuvashakti Industry Limited — MCA Record";
+            document.getElementById('modal-dynamic-body').innerHTML = `
+                <div style="padding:0.9rem; background:var(--bg-offwhite); border:1px solid var(--border-light);">
+                    <div class="field-label">Corporate Identification Number (CIN)</div>
+                    <strong style="font-family:var(--font-mono); font-size:1rem;">U41001UP2025PLC232765</strong>
+                </div>
+                <div style="padding:0.9rem; background:var(--bg-offwhite); border:1px solid var(--border-light);">
+                    <div class="field-label">Registrar of Companies & Date of Incorporation</div>
+                    <strong>ROC Uttar Pradesh I • Incorporated on 14 September 2025</strong>
+                </div>
+                <div style="padding:0.9rem; background:var(--bg-offwhite); border:1px solid var(--border-light);">
+                    <div class="field-label">Company Category & Registered Office</div>
+                    <strong>Public Limited Company (Non-Govt) • Lucknow, Uttar Pradesh, India</strong>
+                </div>
+                <div style="padding:0.9rem; background:var(--bg-offwhite); border:1px solid var(--border-light);">
+                    <div class="field-label">Authorized Operational Verticals</div>
+                    <strong>Civil Construction, Government Tenders (GeM), Global Import-Export (DGFT), Mining & Minerals, PSARA Private Security, IT & Digital Governance</strong>
+                </div>
+            `;
+            document.getElementById('mca-modal').classList.add('open');
+        }
+
+        // =====================================================================
+        // DEDICATED SUB-PAGE ROUTER (CONVERTS EVERY DROPDOWN INTO A FULL PAGE)
+        // =====================================================================
+        const SUBPAGES = {
+            'about': {
+                category: 'The Company',
+                code: 'YIL // CORPORATE HERITAGE',
+                title: 'About Us & Heritage',
+                subtitle: 'Incorporated under ROC Uttar Pradesh I (CIN: U41001UP2025PLC232765), Yuvashakti Industry Limited is built to execute large-scale infrastructure, public procurement, and global trade.',
+                img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Corporate Overview</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Institutional Discipline. Multi-Sector Scale.</h2>
+                    <p style="margin-top:1.25rem; color:var(--text-body);">Yuvashakti Industry Limited (YIL) was established in Lucknow, Uttar Pradesh on 14 September 2025 as a Public Limited enterprise to bridge high-precision civil engineering with compliant government procurement, international import-export logistics, scientific mining, PSARA security, and digital governance.</p>
+                    <div class="metrics-row" style="margin-top:2rem;">
+                        <div><div class="metric-num">2025</div><div class="metric-lbl">ROC Uttar Pradesh I Incorporation</div></div>
+                        <div><div class="metric-num">06</div><div class="metric-lbl">Core Industrial Verticals</div></div>
+                        <div><div class="metric-num">PLC</div><div class="metric-lbl">Public Limited Governance</div></div>
+                    </div>
+                    <h3 style="margin-top:2.5rem; font-size:1.25rem; font-weight:600;">Core Strategic Pillars</h3>
+                    <ul class="subpage-spec-list">
+                        <li><strong>Zero-Compromise Statutory Compliance:</strong> Full adherence to MCA, GFR procurement norms, DGFT customs regulations, DGMS mining safety, and PSARA licensing.</li>
+                        <li><strong>Integrated Supply Chain:</strong> Self-sustained execution where mining aggregates, logistics, site security, and IT telemetry operate under one unified corporate command.</li>
+                        <li><strong>Pan-India & Global Reach:</strong> Anchored in Lucknow with execution corridors across Uttar Pradesh, Western/Central ports (Mundra/JNPT), and GCC trade hubs.</li>
+                    </ul>
+                `
+            },
+            'leadership': {
+                category: 'The Company',
+                code: 'YIL // BOARD & LEADERSHIP',
+                title: 'Leadership & Director’s Desk',
+                subtitle: 'Guided by a public-limited Board of Directors committed to engineering excellence, financial transparency, and nation-building.',
+                img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Director’s Message</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">“Execution is the true measure of corporate trust.”</h2>
+                    <p style="margin-top:1.25rem; color:var(--text-body);">At Yuvashakti Industry Limited, every highway kilometer laid, every government tender fulfilled, every metric ton exported, and every facility secured carries the signature of institutional accountability. Our leadership team brings together civil engineers, tender specialists, trade economists, and security strategists to deliver predictable outcomes on schedule.</p>
+                    <div class="subpage-card" style="margin-top:2rem;">
+                        <div class="field-label">Governance Structure</div>
+                        <ul class="subpage-spec-list">
+                            <li><strong>Board Audit & Risk Committee:</strong> Oversees tender bid viability, working capital discipline, and statutory filings under CIN U41001UP2025PLC232765.</li>
+                            <li><strong>Project Delivery & HSE Directorate:</strong> Enforces ISO 9001, ISO 14001, and ISO 45001 quality and safety benchmarks across all active project sites.</li>
+                            <li><strong>Compliance & Legal Secretariat:</strong> Manages ROC Uttar Pradesh I records, GeM OEM empanelment, and DGFT trade documentation.</li>
+                        </ul>
+                    </div>
+                `
+            },
+            'ecosystem': {
+                category: 'The Company',
+                code: 'YIL // INTEGRATED ECOSYSTEM',
+                title: 'The YIL Ecosystem',
+                subtitle: 'Six specialized operating divisions working in synergy across infrastructure, trade, resources, security, and technology.',
+                img: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Synergy Model</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Six Divisions. One Unified Command.</h2>
+                    <p style="margin-top:1rem; color:var(--text-body);">Rather than operating as disconnected silos, Yuvashakti Industry Limited’s six divisions reinforce one another on every major turnkey project.</p>
+                    <div class="cards-3-grid" style="grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); margin-top:2rem;">
+                        ${groupDivisions.map(d => `
+                            <div class="subpage-card">
+                                <span style="font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-bronze-dark);">${d.code}</span>
+                                <h3 style="font-size:1.15rem; font-weight:600; margin:0.4rem 0 0.6rem;">${d.name}</h3>
+                                <p style="font-size:0.88rem; color:var(--text-body);">${d.desc}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                `
+            },
+            'mca': {
+                category: 'The Company',
+                code: 'MCA // STATUTORY REGISTRY',
+                title: 'MCA Statutory Record',
+                subtitle: 'Official Ministry of Corporate Affairs registration and governance credentials of Yuvashakti Industry Limited.',
+                img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Verified Corporate Identity</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Public Limited Incorporation Details</h2>
+                    <div style="display:grid; gap:1rem; margin-top:1.75rem;">
+                        <div class="subpage-card"><div class="field-label">Legal Entity Name</div><strong>YUVASHAKTI INDUSTRY LIMITED</strong></div>
+                        <div class="subpage-card"><div class="field-label">Corporate Identification Number (CIN)</div><strong style="font-family:var(--font-mono); font-size:1.08rem;">U41001UP2025PLC232765</strong></div>
+                        <div class="subpage-card"><div class="field-label">Registrar of Companies (ROC)</div><strong>ROC Uttar Pradesh I (Kanpur / Lucknow Jurisdiction)</strong></div>
+                        <div class="subpage-card"><div class="field-label">Date of Incorporation & Class</div><strong>14 September 2025 • Public Limited Company (Non-Govt)</strong></div>
+                        <div class="subpage-card"><div class="field-label">Registered Headquarters</div><strong>Lucknow, Uttar Pradesh, India</strong></div>
+                    </div>
+                    <div style="margin-top:1.5rem;">
+                        <button onclick="copyPlain('U41001UP2025PLC232765')" class="ecc-link-btn-dark">Copy CIN Number</button>
+                    </div>
+                `
+            },
+            'careers': {
+                category: 'The Company',
+                code: 'YIL // HUMAN CAPITAL',
+                title: 'Careers & Opportunities',
+                subtitle: 'Build your engineering, procurement, trade, or technology career with a high-growth public limited enterprise.',
+                img: 'https://images.unsplash.com/photo-1531834685032-c34bf0d84c77?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Open Mandates & Roles</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Join Our Lucknow HQ & Site Teams</h2>
+                    <p style="margin-top:1rem; color:var(--text-body);">We welcome applications from driven professionals across civil construction, government tendering, international trade, mining, security operations, and enterprise software.</p>
+                    <ul class="subpage-spec-list">
+                        <li><strong>Senior Civil & Highway Engineers (B.Tech / M.Tech):</strong> Expressway, culvert, and PEB industrial site execution across Uttar Pradesh.</li>
+                        <li><strong>GeM & e-Procurement Bid Managers:</strong> Tender costing, BOQ preparation, and PSU/Ministry vendor compliance.</li>
+                        <li><strong>EXIM & Port Logistics Coordinators:</strong> DGFT IEC documentation, LC banking, and Mundra/JNPT container dispatch.</li>
+                        <li><strong>PSARA Security Operations Supervisors:</strong> Ex-servicemen and trained field officers for industrial facility guarding.</li>
+                    </ul>
+                    <div style="margin-top:2rem;">
+                        <button onclick="openCareerModal()" class="ecc-link-btn-dark" style="background:#141619; color:#FFFFFF;">Open Application Form →</button>
+                    </div>
+                `
+            },
+            'contact': {
+                category: 'The Company',
+                code: 'YIL // LUCKNOW HEADQUARTERS',
+                title: 'Contact Lucknow HQ',
+                subtitle: 'Connect directly with our corporate headquarters, tender desk, or division directors in Lucknow, Uttar Pradesh.',
+                img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Corporate Office & Desk</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Headquarters & Regional Routing</h2>
+                    <div class="subpage-card" style="margin-top:1.5rem;">
+                        <div class="field-label">Registered Headquarters</div>
+                        <p style="font-weight:600; font-size:1.05rem;">${CONFIG.address}</p>
+                        <p style="font-family:var(--font-mono); font-size:0.82rem; color:var(--text-muted); margin-top:0.5rem;">Email: ${CONFIG.email} • Working Hours: Mon–Sat, 09:30 AM – 06:30 PM IST</p>
+                    </div>
+                    <div style="display:flex; flex-wrap:wrap; gap:1rem; margin-top:1.75rem;">
+                        <button onclick="openDocketDrawer()" class="ecc-link-btn-dark" style="background:#141619; color:#FFFFFF;">Generate Official Reference Slip →</button>
+                        <button onclick="openDirectWhatsApp()" class="ecc-link-btn-dark">Direct WhatsApp Connect</button>
+                    </div>
+                `
+            },
+            'expertise-overview': {
+                category: 'Expertise',
+                code: 'YIL // CAPABILITY MATRIX',
+                title: 'Expertise Overview',
+                subtitle: 'Comprehensive turnkey capabilities across all six core divisions of Yuvashakti Industry Limited.',
+                img: 'https://images.unsplash.com/photo-1590644365607-1c5a519a7a37?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Six Verticals</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Multi-Dimensional Industrial Execution</h2>
+                    <div style="display:grid; gap:1.25rem; margin-top:1.75rem;">
+                        ${[...expertiseData.core, ...expertiseData.allied].map(item => `
+                            <div class="subpage-card">
+                                <span style="font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-bronze-dark);">${item.code}</span>
+                                <h3 style="font-size:1.22rem; font-weight:600; margin:0.35rem 0 0.6rem;">${item.titleEn}</h3>
+                                <p style="color:var(--text-body); font-size:0.92rem;">${item.descEn}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                `
+            },
+            'civil-construction': {
+                category: 'Expertise',
+                code: 'DIV 01 // CIVIL & EPC',
+                title: 'Civil & Infrastructure Construction',
+                subtitle: 'Class-A execution of highways, RCC bridges, smart townships, institutional campuses, and pre-engineered industrial structures.',
+                img: 'https://images.unsplash.com/photo-1590644365607-1c5a519a7a37?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Division 01 Capabilities</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Engineering Durable Public & Industrial Assets</h2>
+                    <p style="margin-top:1rem; color:var(--text-body);">Our Civil & Infrastructure division executes greenfield and brownfield construction projects with mechanized batching, quality-tested concrete mixes, and strict milestone scheduling.</p>
+                    <ul class="subpage-spec-list">
+                        <li><strong>Roads, Highways & Bridges:</strong> Bituminous & concrete pavements, RCC box culverts, arterial corridor roads, and storm-water drainage networks.</li>
+                        <li><strong>Institutional & Commercial Buildings:</strong> Administrative complexes, hospitals, educational campuses, and multi-story residential towers.</li>
+                        <li><strong>Industrial Parks & PEB Warehouses:</strong> Heavy-load flooring, pre-engineered steel sheds, boundary walls, and utility sub-stations.</li>
+                    </ul>
+                `
+            },
+            'govt-tenders': {
+                category: 'Expertise',
+                code: 'DIV 02 // PUBLIC PROCUREMENT',
+                title: 'Government Tenders & Turnkey EPC',
+                subtitle: 'Compliant participation and turnkey fulfillment across GeM, Central/State e-Procurement portals, and PSU contracts.',
+                img: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Division 02 Capabilities</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Transparent Institutional & PSU Contracting</h2>
+                    <p style="margin-top:1rem; color:var(--text-body);">Yuvashakti Industry Limited maintains full bid-readiness for GFR-compliant government tenders, municipal infrastructure upgrades, and turnkey equipment supply with multi-year AMC.</p>
+                    <ul class="subpage-spec-list">
+                        <li><strong>GeM & e-Tender Execution:</strong> Direct bidding, OEM authorization management, EMD/PBG banking coordination, and timely delivery inspection.</li>
+                        <li><strong>Urban & Rural Infrastructure:</strong> Solar high-mast street lighting, smart water supply networks, and municipal sanitation assets.</li>
+                        <li><strong>Consortium & JV Partnerships:</strong> Structured joint ventures with specialized engineering OEMs for mega infrastructure bids.</li>
+                    </ul>
+                `
+            },
+            'import-export': {
+                category: 'Expertise',
+                code: 'DIV 03 // GLOBAL EXIM',
+                title: 'Global Import & Export (DGFT)',
+                subtitle: 'DGFT IEC-registered international trade connecting Indian agricultural and industrial producers with GCC, ASEAN, and global markets.',
+                img: 'https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Division 03 Capabilities</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Seamless Cross-Border Supply Chains</h2>
+                    <p style="margin-top:1rem; color:var(--text-body);">Operating through Mundra, JNPT, and ICD inland container depots, our EXIM desk manages end-to-end customs clearance, phytosanitary/quality certification, and Letter of Credit (LC) trade settlement.</p>
+                    <ul class="subpage-spec-list">
+                        <li><strong>Bulk Agro & Commodity Exports:</strong> Basmati & non-basmati rice, pulses, spices, processed foods, and construction aggregates.</li>
+                        <li><strong>Industrial Machinery & Raw Material Imports:</strong> Heavy construction equipment, precision manufacturing components, and specialized polymers.</li>
+                        <li><strong>ICEGATE & Customs Compliance:</strong> Complete HSN classification, freight forwarding, marine insurance, and port-to-warehouse tracking.</li>
+                    </ul>
+                `
+            },
+            'mining': {
+                category: 'Expertise',
+                code: 'DIV 04 // MINING & MINERALS',
+                title: 'Mining & Mineral Operations',
+                subtitle: 'DGMS-aligned aggregate crushing, industrial mineral sourcing, and GPS-tracked bulk transport for infrastructure projects.',
+                img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Division 04 Capabilities</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Responsible Resource Extraction & Supply</h2>
+                    <p style="margin-top:1rem; color:var(--text-body);">Our Mining & Minerals wing supplies calibrated stone aggregates, silica sand, and industrial minerals with strict adherence to environmental clearances and state transit pass (e-MM11) norms.</p>
+                    <ul class="subpage-spec-list">
+                        <li><strong>Highway-Grade Aggregates:</strong> 10mm, 20mm, 40mm, GSB, and WMM crushed stone meeting MoRTH specifications.</li>
+                        <li><strong>Industrial Minerals:</strong> High-purity silica sand, dolomite, and limestone sourcing for glass, steel, and cement plants.</li>
+                        <li><strong>Fleet & Weighbridge Telemetry:</strong> GPS-monitored tipper fleets ensuring zero pilferage and verified tonnage at project gates.</li>
+                    </ul>
+                `
+            },
+            'psara-security': {
+                category: 'Expertise',
+                code: 'DIV 05 // PSARA SECURITY',
+                title: 'PSARA Private Security Services',
+                subtitle: 'Licensed, police-verified industrial guarding, executive protection, 24/7 QRT patrol, and integrated facility management.',
+                img: 'https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Division 05 Capabilities</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Disciplined Asset & Perimeter Protection</h2>
+                    <p style="margin-top:1rem; color:var(--text-body);">YIL’s Private Security division deploys background-verified, uniformed security personnel trained in industrial access control, fire safety response, and VIP protocol.</p>
+                    <ul class="subpage-spec-list">
+                        <li><strong>Industrial & Infrastructure Guarding:</strong> 24/7 gate control, material audit, and perimeter patrolling for factories, warehouses, and construction sites.</li>
+                        <li><strong>Executive & VIP Protection:</strong> Trained Personal Security Officers (PSOs) and convoy escort management.</li>
+                        <li><strong>Integrated Facility Management:</strong> Mechanized housekeeping, pantry, and technical maintenance crews for corporate campuses.</li>
+                    </ul>
+                `
+            },
+            'it-governance': {
+                category: 'Expertise',
+                code: 'DIV 06 // IT & DIGITAL GOV',
+                title: 'IT Services & Digital Governance',
+                subtitle: 'Enterprise ERP platforms, citizen e-governance portals, AI surveillance command centers, and secure cloud infrastructure.',
+                img: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Division 06 Capabilities</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Digital Transformation for Institutions & Enterprises</h2>
+                    <p style="margin-top:1rem; color:var(--text-body);">Our IT & Digital Governance team architects scalable web platforms, workflow automation tools, and IoT command dashboards tailored for government departments and corporate groups.</p>
+                    <ul class="subpage-spec-list">
+                        <li><strong>e-Governance & Citizen Portals:</strong> Bilingual, accessible public service portals, grievance redressal systems, and document verification vaults.</li>
+                        <li><strong>Enterprise ERP & Fleet Telemetry:</strong> Real-time project BOQ tracking, inventory management, and GPS vehicle analytics.</li>
+                        <li><strong>Smart Surveillance & Command Rooms:</strong> IP-CCTV integration, ANPR gate automation, and centralized monitoring setups.</li>
+                    </ul>
+                `
+            },
+            'ongoing-projects': {
+                category: 'Projects',
+                code: 'PORTFOLIO // ACTIVE EXECUTION',
+                title: 'Ongoing Mandates',
+                subtitle: 'Active infrastructure, government tender, EXIM, mining, security, and IT mandates currently under execution.',
+                img: 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Active Portfolio</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Projects Under Active Execution</h2>
+                    <div class="cards-3-grid" style="grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); margin-top:2rem;">
+                        ${portfolioData.filter(p => p.status === 'Ongoing').map(p => `
+                            <article onclick="openDocketWithSector('${p.sector}', '${p.title}')" class="project-card">
+                                <div class="project-media" style="height:200px;">
+                                    <img src="${p.img}" alt="${p.title}" onerror="this.style.display='none'">
+                                    <span class="project-badge">${p.sector}</span>
+                                </div>
+                                <div class="project-meta">
+                                    <div>
+                                        <div class="project-client">${p.client}</div>
+                                        <h3 class="project-title" style="font-size:1.05rem;">${p.title}</h3>
+                                    </div>
+                                    <div class="project-foot">
+                                        <span>${p.location}</span>
+                                        <strong>${p.value}</strong>
+                                    </div>
+                                </div>
+                            </article>
+                        `).join('')}
+                    </div>
+                `
+            },
+            'completed-projects': {
+                category: 'Projects',
+                code: 'PORTFOLIO // EMPANELMENTS & DELIVERED',
+                title: 'Completed & Empaneled',
+                subtitle: 'Verified institutional empanelments, statutory registrations, and completed delivery milestones.',
+                img: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Empanelments & Milestones</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Completed & Empaneled Credentials</h2>
+                    <div class="cards-3-grid" style="grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); margin-top:2rem;">
+                        ${portfolioData.filter(p => p.status === 'Completed').map(p => `
+                            <article onclick="openDocketWithSector('${p.sector}', '${p.title}')" class="project-card">
+                                <div class="project-media" style="height:200px;">
+                                    <img src="${p.img}" alt="${p.title}" onerror="this.style.display='none'">
+                                    <span class="project-badge">${p.sector}</span>
+                                </div>
+                                <div class="project-meta">
+                                    <div>
+                                        <div class="project-client">${p.client}</div>
+                                        <h3 class="project-title" style="font-size:1.05rem;">${p.title}</h3>
+                                    </div>
+                                    <div class="project-foot">
+                                        <span>${p.location}</span>
+                                        <strong>${p.value}</strong>
+                                    </div>
+                                </div>
+                            </article>
+                        `).join('')}
+                    </div>
+                `
+            },
+            'sectors-directory': {
+                category: 'Projects',
+                code: 'SECTORS // FULL DIRECTORY',
+                title: 'Explore Sectors',
+                subtitle: 'Detailed sector-by-sector directory of Yuvashakti Industry Limited’s multi-dimensional operations.',
+                img: 'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1920&q=80',
+                body: `
+                    <span class="eyebrow">Operational Sectors</span>
+                    <h2 class="sec-heading" style="font-size:2rem;">Six Core Sectors Across India</h2>
+                    <div style="display:grid; gap:1.25rem; margin-top:1.75rem;">
+                        ${sectorsList.map(s => `
+                            <div class="subpage-card" style="display:flex; flex-direction:column; gap:0.5rem;">
+                                <span style="font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-bronze-dark);">${s.num} // SECTOR</span>
+                                <h3 style="font-size:1.25rem; font-weight:600;">${s.nameEn}</h3>
+                                <p style="color:var(--text-body); font-size:0.92rem;">${s.descEn}</p>
+                            </div>
+                        `).join('')}
+                    </div>
+                `
+            }
+        };
+
+        function openSubPage(pageKey, e) {
+            if (e) e.preventDefault();
+            const data = SUBPAGES[pageKey] || SUBPAGES['about'];
+
+            document.getElementById('sp-category').textContent = data.category;
+            document.getElementById('sp-crumb-title').textContent = data.title;
+            document.getElementById('sp-code').textContent = data.code;
+            document.getElementById('sp-title').textContent = data.title;
+            document.getElementById('sp-subtitle').textContent = data.subtitle;
+            document.getElementById('sp-hero-img').src = data.img;
+            document.getElementById('sp-main-content').innerHTML = data.body;
+
+            const relatedKeys = Object.keys(SUBPAGES).filter(k => SUBPAGES[k].category === data.category && k !== pageKey);
+            document.getElementById('sp-related-links').innerHTML = relatedKeys.map(k => `
+                <button onclick="openSubPage('${k}')" style="text-align:left; padding:0.55rem 0; border-bottom:1px solid var(--border-light); font-size:0.86rem; font-weight:600; color:var(--text-dark); display:flex; justify-content:space-between;">
+                    <span>${SUBPAGES[k].title}</span>
+                    <span>→</span>
+                </button>
+            `).join('');
+
+            document.getElementById('home-view').classList.add('hidden');
+            document.getElementById('subpage-view').classList.add('active');
+            document.getElementById('ecc-header').classList.add('scrolled');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function goHomePage(e) {
+            if (e) e.preventDefault();
+            document.getElementById('subpage-view').classList.remove('active');
+            document.getElementById('home-view').classList.remove('hidden');
+            if (window.scrollY <= 40) {
+                document.getElementById('ecc-header').classList.remove('scrolled');
+            }
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function closeMcaModal() { document.getElementById('mca-modal').classList.remove('open'); }
+        function openCareerModal() { document.getElementById('career-modal').classList.add('open'); }
+        function closeCareerModal() { document.getElementById('career-modal').classList.remove('open'); }
+
+        function submitCareerForm(e) {
+            e.preventDefault();
+            const name = document.getElementById('car-name').value;
+            closeCareerModal();
+            e.target.reset();
+            showToast(`Application logged for ${name} — YIL HR Desk`);
+        }
+
+        function subscribeBulletin(e) {
+            e.preventDefault();
+            document.getElementById('news-email').value = '';
+            showToast("Subscribed to Yuvashakti Tender & Corporate Bulletin");
+        }
+
+        function openSetupModal() { document.getElementById('setup-modal').classList.add('open'); }
+        function closeSetupModal() { document.getElementById('setup-modal').classList.remove('open'); }
+
+        function saveDomainSetup() {
+            const wa = document.getElementById('set-wa').value.replace(/[^0-9]/g, '');
+            const em = document.getElementById('set-email').value.trim();
+            const ad = document.getElementById('set-addr').value.trim();
+            if (wa) CONFIG.whatsapp = wa;
+            if (em) {
+                CONFIG.email = em;
+                document.getElementById('menu-email').textContent = em;
+                document.getElementById('career-mail-link').href = `mailto:${em}?subject=Career%20Application%20-%20YIL`;
+            }
+            if (ad) {
+                CONFIG.address = ad;
+                document.getElementById('footer-address').textContent = ad;
+            }
+            closeSetupModal();
+            showToast("Domain Contact & WhatsApp Updated");
+        }
+
+        function copyPlain(text) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast("Copied to Clipboard");
+        }
+
+        function showToast(msg) {
+            const el = document.getElementById('toast-banner');
+            el.textContent = msg;
+            el.style.display = 'block';
+            clearTimeout(window._tTimer);
+            window._tTimer = setTimeout(() => { el.style.display = 'none'; }, 3000);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            renderHeroSlide();
+            renderExpertiseCards();
+            renderSectorsStrip();
+            renderPortfolioGrid();
+            renderGroupEcosystem();
+            setInterval(nextHeroSlide, 6500);
+        });
+    </script>
+</body>
+</html>

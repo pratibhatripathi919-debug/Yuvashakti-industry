@@ -1,0 +1,315 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net: Default Deny
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // =========================================================================
+    // GLOBAL HARDENED PRIMITIVES
+    // =========================================================================
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'pratibhatripathi919@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // =========================================================================
+    // ENTITY VALIDATION BLUEPRINTS
+    // =========================================================================
+    function isValidProject(data) {
+      return data.keys().hasAll([
+          'title', 'sector', 'status', 'location', 'areaRange', 'priceLabel',
+          'summary', 'imageKey', 'highlights', 'featured', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'title', 'sector', 'status', 'location', 'areaRange', 'priceLabel',
+          'summary', 'imageKey', 'highlights', 'featured', 'createdAt', 'updatedAt'
+        ])
+        && data.title is string && data.title.size() >= 3 && data.title.size() <= 140
+        && data.sector is string && data.sector in ['apartments', 'plotting', 'farmhouses', 'government']
+        && data.status is string && data.status in ['Ongoing', 'Upcoming', 'Completed']
+        && data.location is string && data.location.size() >= 2 && data.location.size() <= 120
+        && data.areaRange is string && data.areaRange.size() >= 2 && data.areaRange.size() <= 80
+        && data.priceLabel is string && data.priceLabel.size() >= 2 && data.priceLabel.size() <= 80
+        && data.summary is string && data.summary.size() >= 10 && data.summary.size() <= 600
+        && data.imageKey is string && data.imageKey in ['apartments', 'plotting', 'farmhouses', 'government', 'hq']
+        && data.highlights is list && data.highlights.size() >= 1 && data.highlights.size() <= 6
+        && data.highlights[0] is string && data.highlights[0].size() >= 2 && data.highlights[0].size() <= 140
+        && data.featured is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidInquiry(data) {
+      return data.keys().hasAll([
+          'refId', 'name', 'phone', 'email', 'location', 'category',
+          'projectTitle', 'message', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'refId', 'name', 'phone', 'email', 'location', 'category',
+          'projectTitle', 'message', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.refId is string && data.refId.size() >= 6 && data.refId.size() <= 32
+        && data.refId.matches('^YIL-[0-9]{4}-[0-9]{4}$')
+        && data.name is string && data.name.size() >= 2 && data.name.size() <= 100
+        && data.phone is string && data.phone.size() >= 8 && data.phone.size() <= 24
+        && data.email is string && data.email.size() <= 120
+        && data.location is string && data.location.size() <= 120
+        && data.category is string && data.category in [
+          'Residential Apartments',
+          'Planned Plotting',
+          'Farmhouse Estate',
+          'Government / Institutional Works',
+          'Vendor / Corporate Enquiry'
+        ]
+        && data.projectTitle is string && data.projectTitle.size() <= 140
+        && data.message is string && data.message.size() >= 10 && data.message.size() <= 1200
+        && data.status is string && data.status in ['New', 'Contacted', 'Site Visit Scheduled', 'Closed']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidJob(data) {
+      return data.keys().hasAll([
+          'title', 'department', 'location', 'employmentType',
+          'experience', 'summary', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'title', 'department', 'location', 'employmentType',
+          'experience', 'summary', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.title is string && data.title.size() >= 3 && data.title.size() <= 120
+        && data.department is string && data.department.size() >= 2 && data.department.size() <= 80
+        && data.location is string && data.location.size() >= 2 && data.location.size() <= 100
+        && data.employmentType is string && data.employmentType in ['Full-Time', 'Contract', 'Site-Based']
+        && data.experience is string && data.experience.size() >= 2 && data.experience.size() <= 60
+        && data.summary is string && data.summary.size() >= 10 && data.summary.size() <= 600
+        && data.status is string && data.status in ['Open', 'Closed']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidApplication(data) {
+      return data.keys().hasAll([
+          'applicantName', 'phone', 'email', 'roleTitle',
+          'experienceYears', 'note', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'applicantName', 'phone', 'email', 'roleTitle',
+          'experienceYears', 'note', 'status', 'createdAt', 'updatedAt'
+        ])
+        && data.applicantName is string && data.applicantName.size() >= 2 && data.applicantName.size() <= 100
+        && data.phone is string && data.phone.size() >= 8 && data.phone.size() <= 24
+        && data.email is string && data.email.size() >= 5 && data.email.size() <= 120
+        && data.roleTitle is string && data.roleTitle.size() >= 2 && data.roleTitle.size() <= 120
+        && data.experienceYears is string && data.experienceYears.size() >= 1 && data.experienceYears.size() <= 40
+        && data.note is string && data.note.size() >= 5 && data.note.size() <= 800
+        && data.status is string && data.status in ['Received', 'Shortlisted', 'Interviewed', 'Closed']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSiteConfig(data) {
+      return data.keys().hasAll([
+          'whatsappNumber', 'displayPhone', 'contactEmail',
+          'announcementEn', 'announcementHi', 'officeHours', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'whatsappNumber', 'displayPhone', 'contactEmail',
+          'announcementEn', 'announcementHi', 'officeHours', 'updatedAt'
+        ])
+        && data.whatsappNumber is string && data.whatsappNumber.size() >= 10 && data.whatsappNumber.size() <= 15
+        && data.whatsappNumber.matches('^[0-9]{10,15}$')
+        && data.displayPhone is string && data.displayPhone.size() >= 6 && data.displayPhone.size() <= 30
+        && data.contactEmail is string && data.contactEmail.size() >= 5 && data.contactEmail.size() <= 120
+        && data.announcementEn is string && data.announcementEn.size() <= 220
+        && data.announcementHi is string && data.announcementHi.size() <= 220
+        && data.officeHours is string && data.officeHours.size() >= 5 && data.officeHours.size() <= 100
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidAdminUser(data) {
+      return data.keys().hasAll(['email', 'role', 'createdAt'])
+        && data.keys().hasOnly(['email', 'role', 'createdAt'])
+        && data.email is string && data.email.size() >= 5 && data.email.size() <= 120
+        && data.role is string && data.role == 'admin'
+        && data.createdAt is timestamp;
+    }
+
+    // =========================================================================
+    // 1. PUBLIC CORPORATE CATALOG: PROJECTS
+    // =========================================================================
+    match /projects/{projectId} {
+      allow get: if isValidId(projectId);
+      allow list: if resource.data.status in ['Ongoing', 'Upcoming', 'Completed'];
+
+      allow create: if isVerifiedUser()
+        && isValidId(projectId)
+        && isValidProject(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isAdmin();
+
+      allow update: if isVerifiedUser()
+        && isValidId(projectId)
+        && isValidProject(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'sector', 'status', 'location', 'areaRange', 'priceLabel',
+          'summary', 'imageKey', 'highlights', 'featured', 'updatedAt'
+        ])
+        && isAdmin();
+
+      allow delete: if isVerifiedUser() && isValidId(projectId) && isAdmin();
+    }
+
+    // =========================================================================
+    // 2. CLIENT INQUIRIES & MANDATE DOCKETS (STRICT PII ISOLATION)
+    // =========================================================================
+    match /inquiries/{inquiryId} {
+      allow get: if isValidId(inquiryId) && isAdmin();
+      allow list: if isAdmin() && resource.data.status in ['New', 'Contacted', 'Site Visit Scheduled', 'Closed'];
+
+      allow create: if isValidId(inquiryId)
+        && isValidInquiry(incoming())
+        && incoming().status == 'New'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(inquiryId)
+        && isValidInquiry(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().refId == existing().refId
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+        && (existing().status != 'Closed' || isAdmin())
+        && isAdmin();
+
+      allow delete: if isVerifiedUser() && isValidId(inquiryId) && isAdmin();
+    }
+
+    // =========================================================================
+    // 3. PUBLIC CAREER OPENINGS: JOBS
+    // =========================================================================
+    match /jobs/{jobId} {
+      allow get: if isValidId(jobId);
+      allow list: if resource.data.status in ['Open', 'Closed'];
+
+      allow create: if isVerifiedUser()
+        && isValidId(jobId)
+        && isValidJob(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && isAdmin();
+
+      allow update: if isVerifiedUser()
+        && isValidId(jobId)
+        && isValidJob(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'title', 'department', 'location', 'employmentType',
+          'experience', 'summary', 'status', 'updatedAt'
+        ])
+        && isAdmin();
+
+      allow delete: if isVerifiedUser() && isValidId(jobId) && isAdmin();
+    }
+
+    // =========================================================================
+    // 4. CAREER APPLICATIONS (STRICT PII ISOLATION)
+    // =========================================================================
+    match /applications/{applicationId} {
+      allow get: if isValidId(applicationId) && isAdmin();
+      allow list: if isAdmin() && resource.data.status in ['Received', 'Shortlisted', 'Interviewed', 'Closed'];
+
+      allow create: if isValidId(applicationId)
+        && isValidApplication(incoming())
+        && incoming().status == 'Received'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isVerifiedUser()
+        && isValidId(applicationId)
+        && isValidApplication(incoming())
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+        && (existing().status != 'Closed' || isAdmin())
+        && isAdmin();
+
+      allow delete: if isVerifiedUser() && isValidId(applicationId) && isAdmin();
+    }
+
+    // =========================================================================
+    // 5. DYNAMIC PUBLIC SITE CONFIGURATION
+    // =========================================================================
+    match /siteConfig/{configId} {
+      allow get: if isValidId(configId) && configId == 'public';
+      allow list: if false;
+
+      allow create: if isVerifiedUser()
+        && isValidId(configId)
+        && configId == 'public'
+        && isValidSiteConfig(incoming())
+        && incoming().updatedAt == request.time
+        && isAdmin();
+
+      allow update: if isVerifiedUser()
+        && isValidId(configId)
+        && configId == 'public'
+        && isValidSiteConfig(incoming())
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'whatsappNumber', 'displayPhone', 'contactEmail',
+          'announcementEn', 'announcementHi', 'officeHours', 'updatedAt'
+        ])
+        && isAdmin();
+
+      allow delete: if false;
+    }
+
+    // =========================================================================
+    // 6. TRUSTED ADMIN REGISTRY
+    // =========================================================================
+    match /admins/{adminId} {
+      allow get: if isValidId(adminId) && isAdmin();
+      allow list: if isAdmin() && resource.data.role == 'admin';
+
+      allow create: if isVerifiedUser()
+        && isValidId(adminId)
+        && isValidAdminUser(incoming())
+        && incoming().createdAt == request.time
+        && isAdmin();
+
+      allow update: if false;
+      allow delete: if isVerifiedUser() && isValidId(adminId) && isAdmin() && adminId != request.auth.uid;
+    }
+  }
+}

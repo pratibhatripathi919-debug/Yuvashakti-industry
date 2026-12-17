@@ -1,0 +1,422 @@
+{
+  "entities": {
+    "Project": {
+      "title": "Project",
+      "description": "A real estate development, plotting layout, farmhouse estate, or government civil construction project published by Yuvashakti Industry Limited.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 140,
+          "description": "Display title of the project or development"
+        },
+        "sector": {
+          "type": "string",
+          "enum": ["apartments", "plotting", "farmhouses", "government"],
+          "description": "Operating division for the project"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Ongoing", "Upcoming", "Completed"],
+          "description": "Current execution lifecycle status"
+        },
+        "location": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120,
+          "description": "City, corridor, or site locality in Uttar Pradesh"
+        },
+        "areaRange": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Unit or plot dimensions range"
+        },
+        "priceLabel": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Indicative pricing or contract label"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 600,
+          "description": "Concise architectural and engineering overview"
+        },
+        "imageKey": {
+          "type": "string",
+          "enum": ["apartments", "plotting", "farmhouses", "government", "hq"],
+          "description": "Allowlisted local image asset key"
+        },
+        "highlights": {
+          "type": "array",
+          "description": "Key specifications (1 to 6 concise items)"
+        },
+        "featured": {
+          "type": "boolean",
+          "description": "Whether highlighted on the homepage showcase"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp"
+        }
+      },
+      "required": [
+        "title",
+        "sector",
+        "status",
+        "location",
+        "areaRange",
+        "priceLabel",
+        "summary",
+        "imageKey",
+        "highlights",
+        "featured",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Inquiry": {
+      "title": "Inquiry",
+      "description": "A visitor site-visit request, residential purchase enquiry, or institutional tender mandate submitted via the portal.",
+      "type": "object",
+      "properties": {
+        "refId": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 32,
+          "pattern": "^YIL-[0-9]{4}-[0-9]{4}$",
+          "description": "Generated corporate docket reference number"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100,
+          "description": "Full name of the enquirer (PII)"
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 24,
+          "description": "Contact telephone number (PII)"
+        },
+        "email": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120,
+          "description": "Optional email address (PII)"
+        },
+        "location": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120,
+          "description": "Preferred Lucknow locality or city"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "Residential Apartments",
+            "Planned Plotting",
+            "Farmhouse Estate",
+            "Government / Institutional Works",
+            "Vendor / Corporate Enquiry"
+          ],
+          "description": "Target division for the enquiry"
+        },
+        "projectTitle": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 140,
+          "description": "Optional specific project name referenced"
+        },
+        "message": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 1200,
+          "description": "Enquiry details and scope"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["New", "Contacted", "Site Visit Scheduled", "Closed"],
+          "description": "CRM follow-up status"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server submission timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp"
+        }
+      },
+      "required": [
+        "refId",
+        "name",
+        "phone",
+        "email",
+        "location",
+        "category",
+        "projectTitle",
+        "message",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "JobOpening": {
+      "title": "JobOpening",
+      "description": "An employment opening at Yuvashakti Industry Limited in Lucknow or active construction sites.",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 120,
+          "description": "Position title"
+        },
+        "department": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 80,
+          "description": "Operating department"
+        },
+        "location": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100,
+          "description": "Office or site work location"
+        },
+        "employmentType": {
+          "type": "string",
+          "enum": ["Full-Time", "Contract", "Site-Based"],
+          "description": "Engagement type"
+        },
+        "experience": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 60,
+          "description": "Required experience bracket"
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 600,
+          "description": "Role responsibilities and qualification summary"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Open", "Closed"],
+          "description": "Hiring status"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp"
+        }
+      },
+      "required": [
+        "title",
+        "department",
+        "location",
+        "employmentType",
+        "experience",
+        "summary",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "JobApplication": {
+      "title": "JobApplication",
+      "description": "A candidate career application submitted through the Careers portal (contains PII).",
+      "type": "object",
+      "properties": {
+        "applicantName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 100,
+          "description": "Applicant full name (PII)"
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 8,
+          "maxLength": 24,
+          "description": "Applicant phone number (PII)"
+        },
+        "email": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 120,
+          "description": "Applicant email address (PII)"
+        },
+        "roleTitle": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120,
+          "description": "Target role title"
+        },
+        "experienceYears": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40,
+          "description": "Years of relevant experience"
+        },
+        "note": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 800,
+          "description": "Applicant summary or cover note"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["Received", "Shortlisted", "Interviewed", "Closed"],
+          "description": "Recruitment review status"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server submission timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp"
+        }
+      },
+      "required": [
+        "applicantName",
+        "phone",
+        "email",
+        "roleTitle",
+        "experienceYears",
+        "note",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SiteConfig": {
+      "title": "SiteConfig",
+      "description": "Dynamic public contact and announcement configuration managed by company administrators.",
+      "type": "object",
+      "properties": {
+        "whatsappNumber": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 15,
+          "pattern": "^[0-9]{10,15}$",
+          "description": "Official WhatsApp desk digits with country code"
+        },
+        "displayPhone": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 30,
+          "description": "Formatted public contact number"
+        },
+        "contactEmail": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 120,
+          "description": "Official corporate contact email"
+        },
+        "announcementEn": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 220,
+          "description": "Optional live corporate announcement in English"
+        },
+        "announcementHi": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 220,
+          "description": "Optional live corporate announcement in Hindi"
+        },
+        "officeHours": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 100,
+          "description": "Standard Lucknow office visiting hours"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server last-updated timestamp"
+        }
+      },
+      "required": [
+        "whatsappNumber",
+        "displayPhone",
+        "contactEmail",
+        "announcementEn",
+        "announcementHi",
+        "officeHours",
+        "updatedAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized administrator registry document keyed by Firebase Auth UID.",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 120,
+          "description": "Verified administrator email"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin"],
+          "description": "Fixed admin role marker"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server grant timestamp"
+        }
+      },
+      "required": ["email", "role", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/projects/{projectId}": {
+      "schema": { "$ref": "#/entities/Project" },
+      "description": "Publicly readable catalog of residential, plotting, farmhouse, and government construction projects; admin-managed writes."
+    },
+    "/inquiries/{inquiryId}": {
+      "schema": { "$ref": "#/entities/Inquiry" },
+      "description": "Publicly submittable client enquiries and tender dockets; strictly admin-only reads, updates, and deletes for PII isolation."
+    },
+    "/jobs/{jobId}": {
+      "schema": { "$ref": "#/entities/JobOpening" },
+      "description": "Publicly readable career openings in Lucknow; admin-managed writes."
+    },
+    "/applications/{applicationId}": {
+      "schema": { "$ref": "#/entities/JobApplication" },
+      "description": "Publicly submittable job applications; strictly admin-only reads, updates, and deletes for PII isolation."
+    },
+    "/siteConfig/{configId}": {
+      "schema": { "$ref": "#/entities/SiteConfig" },
+      "description": "Publicly readable dynamic contact and announcement settings; admin-only writes."
+    },
+    "/admins/{adminId}": {
+      "schema": { "$ref": "#/entities/AdminUser" },
+      "description": "Trusted administrator lookup registry; strictly admin-only read and write."
+    }
+  }
+}
